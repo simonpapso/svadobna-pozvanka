@@ -18,7 +18,10 @@
   --line: #d5d5c2;
   --header-height: 5.05rem;
   --section-space: clamp(3rem, 5.5vw, 5rem);
-  --garland-height: clamp(5rem, 7vw, 6.5rem);
+  --garland-height: clamp(7rem, 10vw, 9rem);
+  --garland-tile-width: clamp(48rem, 78vw, 64rem);
+  /* The 2172 × 724 flower image has its connecting stem at y = 402. */
+  --garland-stem-offset: calc(var(--garland-tile-width) * 40 / 2172);
   --serif: "Playfair Display", Georgia, serif;
   --sans: "DM Sans", system-ui, sans-serif;
   --script: "Great Vibes", "Playfair Display", Georgia, serif;
@@ -235,8 +238,10 @@ h1 em { margin-inline: .2em .25em; color: var(--olive); font-size: .62em; letter
   inset: auto 0 calc(var(--garland-height) * -.5);
   z-index: 2;
   height: var(--garland-height);
-  background: url("./assets/floral-divider-natural.png") center / clamp(48rem, 78vw, 64rem) auto repeat-x;
-  opacity: .8;
+  background:
+    url("./assets/floral-divider-natural.png") center calc(50% - var(--garland-stem-offset)) / var(--garland-tile-width) auto repeat-x,
+    linear-gradient(#9aa878, #9aa878) center / 100% 2px no-repeat;
+  opacity: 1;
   pointer-events: none;
 }
 .section-garland-top { top: calc(var(--garland-height) * -.5); bottom: auto; }
@@ -250,8 +255,6 @@ h1 em { margin-inline: .2em .25em; color: var(--olive); font-size: .62em; letter
     linear-gradient(90deg, rgb(255 253 248 / 87%), rgb(255 253 248 / 78%), rgb(255 253 248 / 87%)),
     url("./assets/countdown-mediterranean.png") center 55% / cover no-repeat,
     #fffdf8;
-  -webkit-mask-image: linear-gradient(to bottom, transparent, #000 64px);
-  mask-image: linear-gradient(to bottom, transparent, #000 64px);
   pointer-events: none;
 }
 .countdown-inner { min-height: 11rem; padding-block: 3.5rem 1.5rem; display: flex; justify-content: space-between; align-items: center; gap: 1.4rem; }
