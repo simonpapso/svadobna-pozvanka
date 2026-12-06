@@ -237,6 +237,21 @@ h2 em { color: var(--olive); }
 .event-rsvp:hover { background: var(--green); color: var(--white); }
 .event-route { display: block; width: fit-content; margin: 1rem auto 0; }
 
+.story {
+  padding-block: clamp(3.5rem, 7vw, 6rem);
+  border-block: 1px solid var(--line);
+  background:
+    repeating-linear-gradient(0deg, rgb(255 255 255 / 13%) 0 1px, transparent 1px 4px),
+    repeating-linear-gradient(90deg, rgb(83 94 68 / 2%) 0 1px, transparent 1px 4px),
+    var(--paper);
+  text-align: center;
+}
+.story-inner { max-width: 46rem; }
+.story-ornament { display: block; margin-bottom: 1.1rem; color: var(--olive); font: 400 1.7rem/1.2 var(--script); }
+.story-ornament i { padding-inline: .15em; font-size: .75em; }
+.story h2 { font-size: clamp(2.6rem, 4.5vw, 4rem); }
+.story p { margin: 1.5rem auto 0; max-width: 36rem; color: var(--muted); font: 400 clamp(1.25rem, 2.4vw, 1.7rem)/1.65 var(--serif); text-wrap: pretty; }
+
 .feast { border-bottom: 1px solid var(--line); }
 .feast h2 { margin-top: 0; }
 .course-list {
