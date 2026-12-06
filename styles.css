@@ -1,3 +1,11 @@
+@font-face {
+  font-family: "Great Vibes";
+  src: url("./assets/fonts/GreatVibes-Regular.ttf") format("truetype");
+  font-style: normal;
+  font-weight: 400;
+  font-display: swap;
+}
+
 :root {
   color-scheme: light;
   --paper: #f8f4ea;
@@ -11,6 +19,7 @@
   --header-height: 5.05rem;
   --serif: "Playfair Display", Georgia, serif;
   --sans: "DM Sans", system-ui, sans-serif;
+  --script: "Great Vibes", "Playfair Display", Georgia, serif;
 }
 
 *, *::before, *::after { box-sizing: border-box; }
@@ -49,19 +58,20 @@ html.invitation-intro-active { overflow: hidden; }
 }
 .invitation-intro[open] { display: grid; place-items: center; }
 .invitation-intro::backdrop { background: transparent; }
-.invitation-intro-inner { width: min(100%, 25rem); text-align: center; }
-.invitation-intro-caption { margin-bottom: 4rem; font: 400 clamp(1.3rem, 5vw, 1.7rem)/1.4 var(--serif); }
-.invitation-intro-caption { transition: opacity .35s ease; }
+.invitation-intro-inner { width: min(100%, 29rem); text-align: center; }
+.invitation-intro-caption { margin-bottom: 3rem; padding-inline: .5rem; font: 400 clamp(2.6rem, 9vw, 3.65rem)/1.3 var(--script); transition: opacity .35s ease; }
+.invitation-intro-caption em { margin-inline: .12em; font-size: .7em; }
 .envelope {
+  --paper-grain: repeating-linear-gradient(15deg, rgb(255 255 255 / 9%) 0 1px, transparent 1px 4px);
   position: relative;
   display: block;
   width: 100%;
-  aspect-ratio: 1.55;
+  aspect-ratio: 1.45;
   padding: 0;
-  border: 1px solid #d5cfbc;
-  border-radius: 3px;
-  background: #e4ddcb;
-  box-shadow: 0 14px 40px rgb(65 61 43 / 9%);
+  border: 1px solid #d6c9b6;
+  border-radius: 4px;
+  background: var(--paper-grain), linear-gradient(135deg, #e6d9c6, #f1e7d8);
+  box-shadow: 0 22px 50px -12px rgb(65 49 31 / 18%), 0 3px 7px rgb(65 49 31 / 7%);
   perspective: 1000px;
   -webkit-tap-highlight-color: transparent;
   transition: transform 1s cubic-bezier(.22, .61, .36, 1) .65s;
@@ -84,14 +94,17 @@ html.invitation-intro-active { overflow: hidden; }
   position: absolute;
   inset: 0;
   z-index: 2;
-  background: linear-gradient(32deg, #eee7d7 50%, #e8dfcd 50%);
+  background:
+    var(--paper-grain),
+    linear-gradient(145deg, transparent 49.7%, rgb(255 252 245 / 65%) 49.9%, transparent 50.3%),
+    linear-gradient(35deg, #eee2d0 49.8%, #d9cbb6 50%, #e6d8c3 50.3%, #f1e7d7);
   clip-path: polygon(0 0, 50% 54%, 100% 0, 100% 100%, 0 100%);
 }
 .envelope-flap {
   position: absolute;
   inset: 0;
   z-index: 3;
-  background: #f0e9da;
+  background: var(--paper-grain), linear-gradient(170deg, #f6eee2, #e8dcc8 55%, #cfbea5);
   clip-path: polygon(0 0, 100% 0, 50% 55%);
   transform-origin: top center;
   backface-visibility: hidden;
@@ -100,27 +113,39 @@ html.invitation-intro-active { overflow: hidden; }
 .envelope-seal {
   position: absolute;
   z-index: 4;
-  top: 46%;
+  top: 54%;
   left: 50%;
   display: grid;
   place-items: center;
-  width: 2.7rem;
-  height: 2.7rem;
-  border: 1px solid #7b8669;
-  border-radius: 50%;
-  color: var(--white);
-  background: #7b8669;
-  box-shadow: inset 0 0 0 3px #8c977b;
-  font: italic 1.4rem/1 var(--serif);
+  width: clamp(4rem, 15vw, 4.7rem);
+  height: auto;
+  aspect-ratio: 1;
+  border: 1px solid #74232b;
+  border-radius: 47% 51% 48% 52% / 51% 46% 54% 49%;
+  color: #e2b3aa;
+  background:
+    radial-gradient(circle, transparent 57%, #50101b 59%, #a34a55 63%, #6d1926 68%, transparent 72%),
+    radial-gradient(ellipse at 32% 22%, #b65b61, #892f3c 42%, #681524 77%, #9f4550);
+  box-shadow: 1px 4px 7px rgb(66 25 19 / 28%), inset 1px 2px 3px #d48786, inset -2px -3px 4px #470c17;
   transform: translate(-50%, -50%);
   transition: opacity .25s ease, transform .35s ease;
 }
+.seal-monogram {
+  position: absolute;
+  inset: 20%;
+  font: 400 clamp(1.55rem, 5.8vw, 1.9rem)/1 var(--script);
+  text-shadow: 0 1px 1px #400a13, 0 -1px 0 rgb(255 220 202 / 25%);
+  transform: rotate(-8deg);
+}
+.seal-monogram [data-initial-first] { position: absolute; top: 0; left: 3%; }
+.seal-monogram i { position: absolute; top: 38%; left: 39%; font-size: .5em; font-style: normal; }
+.seal-monogram [data-initial-second] { position: absolute; right: 0; bottom: -7%; }
 .invitation-intro[open]:not(.is-opening) .envelope-seal::before,
 .invitation-intro[open]:not(.is-opening) .envelope-seal::after {
   content: "";
   position: absolute;
   inset: -3px;
-  border: 1px solid #7b8669;
+  border: 1px solid #923845;
   border-radius: 50%;
   pointer-events: none;
   animation: seal-ripple 2.8s ease-out infinite;

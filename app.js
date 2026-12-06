@@ -31,6 +31,8 @@ document.title = `${wedding.firstName} & ${wedding.secondName} — Svadobná poz
 document.querySelector("#names").setAttribute("aria-label", `${wedding.firstName} a ${wedding.secondName}`);
 fill("[data-first]", wedding.firstName);
 fill("[data-second]", wedding.secondName);
+fill("[data-initial-first]", Array.from(wedding.firstName)[0]);
+fill("[data-initial-second]", Array.from(wedding.secondName)[0]);
 fill("[data-place-summary]", wedding.placeSummary);
 fill("[data-date]", weddingDate.format(start));
 document.querySelectorAll("[data-date]").forEach(element => {

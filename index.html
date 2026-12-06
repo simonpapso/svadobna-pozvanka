@@ -10,14 +10,15 @@
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&amp;family=Playfair+Display:ital,wght@0,400;0,500;1,400&amp;display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="./styles.css?v=11">
+  <link rel="preload" href="./assets/fonts/GreatVibes-Regular.ttf" as="font" type="font/ttf" crossorigin>
+  <link rel="stylesheet" href="./styles.css?v=12">
   <script src="./wedding.js?v=5" defer></script>
-  <script src="./app.js?v=4" defer></script>
+  <script src="./app.js?v=5" defer></script>
 </head>
 <body>
   <dialog class="invitation-intro" aria-label="Svadobná pozvánka">
     <div class="invitation-intro-inner">
-      <p class="invitation-intro-caption">Máme pre vás pozvanie</p>
+      <p class="invitation-intro-caption"><span data-first>Janka</span> <em>a</em> <span data-second>Šimon</span></p>
       <button class="envelope" type="button" aria-label="Otvoriť svadobnú pozvánku">
         <span class="envelope-letter" aria-hidden="true">
           <span class="brand" data-monogram>J <span>&amp;</span> Š</span>
@@ -25,7 +26,9 @@
         </span>
         <span class="envelope-pocket" aria-hidden="true"></span>
         <span class="envelope-flap" aria-hidden="true"></span>
-        <span class="envelope-seal" aria-hidden="true">&amp;</span>
+        <span class="envelope-seal" aria-hidden="true">
+          <span class="seal-monogram"><span data-initial-first>J</span><i>&amp;</i><span data-initial-second>Š</span></span>
+        </span>
       </button>
     </div>
   </dialog>
