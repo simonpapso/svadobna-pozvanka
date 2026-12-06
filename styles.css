@@ -51,8 +51,7 @@ html.invitation-intro-active { overflow: hidden; }
 .invitation-intro::backdrop { background: transparent; }
 .invitation-intro-inner { width: min(100%, 25rem); text-align: center; }
 .invitation-intro-caption { margin-bottom: 4rem; font: 400 clamp(1.3rem, 5vw, 1.7rem)/1.4 var(--serif); }
-.invitation-intro-hint { margin-top: 2.5rem; color: var(--muted); font-size: .8rem; letter-spacing: .06em; }
-.invitation-intro-caption, .invitation-intro-hint { transition: opacity .35s ease; }
+.invitation-intro-caption { transition: opacity .35s ease; }
 .envelope {
   position: relative;
   display: block;
@@ -116,8 +115,23 @@ html.invitation-intro-active { overflow: hidden; }
   transform: translate(-50%, -50%);
   transition: opacity .25s ease, transform .35s ease;
 }
+.invitation-intro[open]:not(.is-opening) .envelope-seal::before,
+.invitation-intro[open]:not(.is-opening) .envelope-seal::after {
+  content: "";
+  position: absolute;
+  inset: -3px;
+  border: 1px solid #7b8669;
+  border-radius: 50%;
+  pointer-events: none;
+  animation: seal-ripple 2.8s ease-out infinite;
+}
+.invitation-intro[open]:not(.is-opening) .envelope-seal::after { animation-delay: -1.4s; }
+@keyframes seal-ripple {
+  0% { transform: scale(1); opacity: .55; }
+  100% { transform: scale(2.5); opacity: 0; }
+}
 .invitation-intro.is-opening { opacity: 0; pointer-events: none; }
-.is-opening .invitation-intro-caption, .is-opening .invitation-intro-hint { opacity: 0; }
+.is-opening .invitation-intro-caption { opacity: 0; }
 .is-opening .envelope-seal { opacity: 0; transform: translate(-50%, -50%) scale(.9); }
 .is-opening .envelope-flap { transform: rotateX(180deg); }
 .is-opening .envelope-letter { transform: translateY(-38%); }
@@ -125,7 +139,6 @@ html.invitation-intro-active { overflow: hidden; }
 @media (max-height: 480px) {
   .invitation-intro-inner { width: min(55vh, 20rem); }
   .invitation-intro-caption { margin-bottom: 1rem; }
-  .invitation-intro-hint { margin-top: 1rem; }
 }
 
 .site-header { position: absolute; inset: 0 0 auto; z-index: 2; }
@@ -283,4 +296,11 @@ footer .brand { display: inline-block; margin-bottom: .6rem; }
 @media (prefers-reduced-motion: reduce) {
   html { scroll-behavior: auto; }
   *, *::before, *::after { transition: none !important; }
+  .invitation-intro[open]:not(.is-opening) .envelope-seal::before,
+  .invitation-intro[open]:not(.is-opening) .envelope-seal::after {
+    animation: none;
+    transform: scale(1.35);
+    opacity: .4;
+  }
+  .invitation-intro[open]:not(.is-opening) .envelope-seal::after { display: none; }
 }
