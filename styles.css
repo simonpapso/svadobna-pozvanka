@@ -199,10 +199,10 @@ nav a:hover { text-decoration: underline; text-underline-offset: .35em; }
 .nav-reply { border: 1px solid var(--olive); padding: .51rem 1rem; }
 .menu-toggle { display: none; padding: .45rem .8rem; background: var(--paper); border: 1px solid var(--olive); color: var(--green); }
 
-/* The shared photograph stays behind the opening content only. */
+/* Static photograph behind the opening content; no sticky/parallax movement. */
 .opening-scenes { position: relative; isolation: isolate; overflow: clip; }
-.opening-backdrop { position: sticky; top: 0; height: 100svh; overflow: hidden; background: #e2d9c6; }
-.opening-content { position: relative; z-index: 1; margin-top: -100svh; }
+.opening-backdrop { position: absolute; inset: 0; height: 100%; overflow: hidden; background: #e2d9c6; }
+.opening-content { position: relative; z-index: 1; }
 #names:focus { outline: none; }
 .hero { --hero-light: ellipse 42rem 22rem; position: relative; isolation: isolate; display: grid; min-height: calc(var(--header-height) + clamp(37rem, 82svh, 51rem)); background: transparent; }
 .hero-photo, .hero::after { position: absolute; inset: 0; }
@@ -463,8 +463,6 @@ footer .brand { display: inline-block; margin-bottom: .6rem; }
 }
 @media (prefers-reduced-motion: reduce) {
   html { scroll-behavior: auto; }
-  .opening-backdrop { position: absolute; inset: 0; height: 100%; }
-  .opening-content { margin-top: 0; }
   *, *::before, *::after { transition: none !important; }
   .invitation-intro[open]:not(.is-opening) .envelope-seal::before,
   .invitation-intro[open]:not(.is-opening) .envelope-seal::after {
