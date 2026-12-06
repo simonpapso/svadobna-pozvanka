@@ -1,0 +1,34 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 320 200" fill="none">
+  <defs>
+    <g id="blue-flower">
+      <path d="M0 0C-17-2-22-17-12-19C-5-21-1-12 0-5C1-19 9-24 15-17C21-11 13-4 5-1C19-5 25 3 19 10C14 17 6 10 2 4C8 18 0 23-7 17C-14 12-6 4-2 2C-17 11-25 3-18-4C-12-9-5-4 0 0Z" fill="#c5def0" stroke="#a4bfd4" stroke-width=".6"/>
+      <path d="M0-3L2 1L0 5L-3 1Z" fill="#fff9dd"/>
+    </g>
+    <g id="butter-flower">
+      <g fill="#f2e7b5" stroke="#e1d29e" stroke-width=".5">
+        <ellipse cy="-10" rx="5" ry="10"/><ellipse cy="-10" rx="5" ry="10" transform="rotate(45)"/><ellipse cy="-10" rx="5" ry="10" transform="rotate(90)"/><ellipse cy="-10" rx="5" ry="10" transform="rotate(135)"/><ellipse cy="-10" rx="5" ry="10" transform="rotate(180)"/><ellipse cy="-10" rx="5" ry="10" transform="rotate(225)"/><ellipse cy="-10" rx="5" ry="10" transform="rotate(270)"/><ellipse cy="-10" rx="5" ry="10" transform="rotate(315)"/>
+      </g>
+      <circle r="4" fill="#c6b571"/><circle r="2" fill="#e6d38d"/>
+    </g>
+  </defs>
+  <g stroke="#8f9e79" stroke-width="1.3" stroke-linecap="round">
+    <path d="M22 179C91 148 157 107 275 35M73 151C112 104 143 75 188 38M139 119C188 118 226 119 284 96M190 87C213 62 217 43 218 22"/>
+    <path d="M62 158L48 132M98 140L124 147M119 126L104 106M160 104L179 112M204 78L199 61M237 60L260 60M91 130L79 112M149 80L143 62"/>
+  </g>
+  <g fill="#b0bea0">
+    <path d="M48 132C31 132 28 116 31 106C47 108 54 118 48 132ZM104 106C88 105 85 91 89 80C103 82 110 94 104 106ZM199 61C185 58 183 46 188 37C200 43 205 51 199 61Z"/>
+    <path d="M124 147C137 130 151 133 157 139C150 152 135 155 124 147ZM179 112C189 99 203 100 211 107C200 119 189 121 179 112ZM260 60C267 44 282 44 290 49C285 63 273 67 260 60Z"/>
+  </g>
+  <g fill="#cad5b4">
+    <path d="M79 112C65 108 63 96 68 86C80 91 84 100 79 112ZM143 62C129 54 130 43 134 34C148 43 150 53 143 62ZM194 121C200 136 216 135 224 129C217 117 204 115 194 121Z"/>
+  </g>
+  <use href="#blue-flower" transform="translate(223 68) rotate(25) scale(.8)"/>
+  <use href="#blue-flower" transform="translate(251 48) rotate(-20) scale(.65)"/>
+  <use href="#blue-flower" transform="translate(276 30) rotate(15) scale(.45)"/>
+  <use href="#blue-flower" transform="translate(207 88) rotate(-12) scale(.7)"/>
+  <use href="#butter-flower" transform="translate(117 114) rotate(15)"/>
+  <use href="#butter-flower" transform="translate(168 57) scale(.65)"/>
+  <g fill="#fffcf0" stroke="#d5d9bb" stroke-width=".6">
+    <circle cx="218" cy="22" r="4"/><circle cx="222" cy="33" r="3"/><circle cx="212" cy="37" r="3.5"/><circle cx="286" cy="95" r="4"/><circle cx="274" cy="99" r="3"/>
+  </g>
+</svg>
