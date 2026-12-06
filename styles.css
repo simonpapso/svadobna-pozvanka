@@ -18,6 +18,7 @@
   --line: #d5d5c2;
   --header-height: 5.05rem;
   --section-space: clamp(3rem, 5.5vw, 5rem);
+  --garland-height: clamp(7rem, 10vw, 9.5rem);
   --serif: "Playfair Display", Georgia, serif;
   --sans: "DM Sans", system-ui, sans-serif;
   --script: "Great Vibes", "Playfair Display", Georgia, serif;
@@ -229,9 +230,8 @@ h1 em { margin-inline: .2em .25em; color: var(--olive); font-size: .62em; letter
 .primary:hover { background: #455743; }
 .primary:disabled { opacity: .72; cursor: wait; }
 
-.hero-countdown { --garland-height: clamp(7rem, 10vw, 9.5rem); }
 .hero-countdown .hero { z-index: 2; }
-.hero-countdown-garland {
+.hero-countdown-garland, .section-garland {
   position: absolute;
   inset: auto 0 calc(var(--garland-height) * -.5);
   z-index: 2;
@@ -239,6 +239,7 @@ h1 em { margin-inline: .2em .25em; color: var(--olive); font-size: .62em; letter
   background: url("./assets/mediterranean-border-straight.png") center / clamp(54rem, 85vw, 74rem) auto repeat-x;
   pointer-events: none;
 }
+.section-garland-top { top: calc(var(--garland-height) * -.5); bottom: auto; }
 .countdown { position: relative; isolation: isolate; background: transparent; }
 .countdown::before {
   content: "";
@@ -355,7 +356,10 @@ h2 em { color: var(--olive); }
 .story h2 { font-size: clamp(2.6rem, 4.5vw, 4rem); }
 .story p { margin: 1.5rem auto 0; max-width: 36rem; color: var(--muted); font: 400 clamp(1.25rem, 2.4vw, 1.7rem)/1.65 var(--serif); text-wrap: pretty; }
 
-.feast { background: #fff; }
+.feast { position: relative; z-index: 2; background: #fff; }
+.feast > .section { padding-block: max(var(--section-space), calc(var(--garland-height) * .5 + 1rem)); }
+.story { padding-bottom: max(var(--section-space), calc(var(--garland-height) * .5 + 1rem)); }
+.feast + .dress > .section { padding-top: max(var(--section-space), calc(var(--garland-height) * .5 + 1rem)); }
 .feast h2 { margin-top: 0; }
 .feast .section-lead::after {
   content: "";
