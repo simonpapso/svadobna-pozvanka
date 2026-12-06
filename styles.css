@@ -200,14 +200,13 @@ nav a:hover { text-decoration: underline; text-underline-offset: .35em; }
 .nav-reply { border: 1px solid var(--olive); padding: .51rem 1rem; }
 .menu-toggle { display: none; padding: .45rem .8rem; background: var(--paper); border: 1px solid var(--olive); color: var(--green); }
 
-/* Static photograph behind the opening content; no sticky/parallax movement. */
+/* The opening photograph keeps its own aspect ratio and scrolls normally. */
 .opening-scenes { position: relative; isolation: isolate; overflow: clip; }
-.opening-backdrop { position: absolute; inset: 0; height: 100%; overflow: hidden; background: #e2d9c6; }
 .opening-content { position: relative; z-index: 1; }
 #names:focus { outline: none; }
-.hero { --hero-light: ellipse 42rem 22rem; position: relative; isolation: isolate; display: grid; min-height: calc(var(--header-height) + clamp(37rem, 82svh, 51rem)); background: transparent; }
-.hero-photo, .hero::after { position: absolute; inset: 0; }
-.hero-photo { object-position: 50% 55%; }
+.hero { --hero-light: ellipse 42rem 22rem; position: relative; isolation: isolate; display: grid; grid-template-columns: minmax(0, 1fr); background: var(--paper); }
+.hero::after { position: absolute; inset: 0; }
+.hero-photo { grid-area: 1 / 1; align-self: center; min-width: 0; width: 100%; height: auto; object-fit: contain; object-position: center; }
 .hero::after {
   content: "";
   background:
@@ -215,7 +214,7 @@ nav a:hover { text-decoration: underline; text-underline-offset: .35em; }
     radial-gradient(var(--hero-light) at center, rgb(248 244 234 / 89%), rgb(248 244 234 / 82%) 42%, rgb(248 244 234 / 42%) 70%, transparent 100%);
   pointer-events: none;
 }
-.hero-inner { z-index: 1; display: grid; place-items: center; padding-block: var(--header-height); }
+.hero-inner { grid-area: 1 / 1; min-width: 0; z-index: 1; display: grid; place-items: center; padding-block: var(--header-height); }
 .hero-copy { width: 100%; text-align: center; }
 .eyebrow { display: flex; align-items: center; gap: .65rem; font-size: .875rem; font-weight: 700; letter-spacing: .17em; line-height: 1.4; text-transform: uppercase; color: var(--olive); }
 .eyebrow::before { content: ""; width: 1.7rem; height: 1px; background: currentColor; }
@@ -439,8 +438,7 @@ footer .brand { display: inline-block; margin-bottom: .6rem; }
   .wrap, .header-inner { width: calc(100% - 4rem); }
 }
 @media (max-width: 760px) {
-  .hero { --hero-light: ellipse 98% 37%; min-height: calc(var(--header-height) + clamp(34rem, 83svh, 43rem)); }
-  .hero-photo { object-position: 36% 54%; }
+  .hero { --hero-light: ellipse 98% 37%; }
   h1 { font-size: clamp(2.9rem, 12vw, 5.25rem); margin-block: .65rem .85rem; }
 }
 @media (max-width: 690px) {
