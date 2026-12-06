@@ -10,9 +10,9 @@
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&amp;family=Playfair+Display:ital,wght@0,400;0,500;1,400&amp;display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="./styles.css?v=9">
-  <script src="./wedding.js?v=4" defer></script>
-  <script src="./app.js?v=3" defer></script>
+  <link rel="stylesheet" href="./styles.css?v=10">
+  <script src="./wedding.js?v=5" defer></script>
+  <script src="./app.js?v=4" defer></script>
 </head>
 <body>
   <dialog class="invitation-intro" aria-label="Svadobná pozvánka">
@@ -37,8 +37,8 @@
       <a class="brand" href="#uvod" data-monogram aria-label="Na úvod">J <span>&amp;</span> Š</a>
       <button class="menu-toggle" type="button" aria-controls="navigacia" aria-expanded="false" hidden>Menu</button>
       <nav id="navigacia" aria-label="Hlavná navigácia">
-        <a href="#program">Program</a>
-        <a href="#miesto">Miesta</a>
+        <a href="#program">Obrad</a>
+        <a href="#miesto">Hostina</a>
         <a href="#menu-hostiny">Menu hostiny</a>
         <a href="#oblecenie">Oblečenie</a>
         <a href="#otazky">Otázky</a>
@@ -69,40 +69,45 @@
       </div>
     </div>
 
-    <section id="program" class="schedule section wrap" aria-labelledby="program-title">
-      <div class="section-lead">
-        <p class="eyebrow">Program</p>
-        <h2 id="program-title">Ako bude<br> plynúť <em>deň</em></h2>
-        <p>Presné časy doplníme pred svadbou.</p>
-        <button class="text-action" id="calendar" type="button" hidden>Pridať do kalendára</button>
+    <section id="program" class="event-section" aria-labelledby="ceremony-title" data-place="ceremony">
+      <div class="wrap event-row">
+        <div class="event-picture">
+          <img data-photo="couple" src="https://images.pexels.com/photos/5086370/pexels-photo-5086370.jpeg?auto=compress&amp;cs=tinysrgb&amp;w=2000" alt="Ilustračná svadobná fotografia páru na lúke" loading="lazy" width="1200" height="900">
+        </div>
+        <div class="event-copy">
+          <p class="eyebrow">Náš svadobný deň</p>
+          <h2 id="ceremony-title">Svadobný <em>obrad</em></h2>
+          <p class="event-date"><time data-date datetime="2027-06-19">19. júna 2027</time></p>
+          <p class="event-time" data-event-time>Čas obradu doplníme</p>
+          <h3 data-place-name>Kostol Najsvätejšej Trojice</h3>
+          <p class="event-address" data-place-address>Sverepec, 017 01</p>
+          <div class="event-links">
+            <a data-map href="https://www.google.com/maps/search/?api=1&amp;query=Kostol%20Najsv%C3%A4tej%C5%A1ej%20Trojice%2C%20Sverepec" target="_blank" rel="noopener noreferrer">Zobraziť mapu<span class="sr-only"> obradu</span></a>
+            <button class="event-calendar" data-calendar type="button" hidden>Pridať svadbu do kalendára</button>
+          </div>
+          <a class="button event-rsvp" href="#rsvp">Potvrdiť účasť</a>
+        </div>
       </div>
-      <ol class="timeline" id="timeline" role="list">
-        <li><div><h3>Svadobný obrad</h3><p>Stretneme sa v Kostole Najsvätejšej Trojice vo Sverepci.</p></div></li>
-        <li><div><h3>Presun do Nimnice</h3><p>Po obrade sa presunieme zo Sverepca do Kursalonu v Kúpeľoch Nimnica.</p></div></li>
-        <li><div><h3>Svadobná hostina</h3><p>V Kursalone si spolu pripijeme a oslávime svadbu.</p></div></li>
-      </ol>
     </section>
 
-    <section id="miesto" class="venue" aria-labelledby="venue-title">
-      <div class="wrap venue-inner">
-        <div class="venue-picture"><img data-photo="venue" alt="Ilustračná fotografia svadobnej hostiny v záhrade" loading="lazy" width="760" height="620"></div>
-        <div class="venue-copy">
-          <h2 id="venue-title">Kde sa stretneme</h2>
-          <div class="venue-places">
-            <article data-place="ceremony">
-              <p class="place-type">Obrad</p>
-              <h3 data-place-name>Kostol Najsvätejšej Trojice</h3>
-              <p data-place-address>Sverepec, 017 01</p>
-              <a class="venue-link" data-map href="https://www.google.com/maps/search/?api=1&amp;query=Kostol%20Najsv%C3%A4tej%C5%A1ej%20Trojice%2C%20Sverepec" target="_blank" rel="noopener noreferrer">Mapa kostola</a>
-            </article>
-            <article data-place="reception">
-              <p class="place-type">Hostina</p>
-              <h3 data-place-name>Kursalon</h3>
-              <p data-place-address>Kúpele Nimnica 106, 020 71 Nimnica</p>
-              <a class="venue-link" data-map href="https://www.google.com/maps/search/?api=1&amp;query=Kursalon%2C%20K%C3%BApele%20Nimnica" target="_blank" rel="noopener noreferrer">Mapa Kursalonu</a>
-            </article>
+    <section id="miesto" class="event-section event-section-reverse" aria-labelledby="reception-title" data-place="reception">
+      <div class="wrap event-row">
+        <div class="event-picture">
+          <img data-photo="venue" src="https://images.pexels.com/photos/15283448/pexels-photo-15283448.jpeg?auto=compress&amp;cs=tinysrgb&amp;w=1050" alt="Ilustračná fotografia svadobnej hostiny v záhrade" loading="lazy" width="1200" height="900">
+        </div>
+        <div class="event-copy">
+          <p class="eyebrow">Spoločná oslava</p>
+          <h2 id="reception-title">Svadobná <em>hostina</em></h2>
+          <p class="event-date"><time data-date datetime="2027-06-19">19. júna 2027</time></p>
+          <p class="event-time" data-event-time>Čas hostiny doplníme</p>
+          <h3 data-place-name>Kursalon</h3>
+          <p class="event-address" data-place-address>Kúpele Nimnica 106, 020 71 Nimnica</p>
+          <div class="event-links">
+            <a data-map href="https://www.google.com/maps/search/?api=1&amp;query=Kursalon%2C%20K%C3%BApele%20Nimnica" target="_blank" rel="noopener noreferrer">Zobraziť mapu<span class="sr-only"> hostiny</span></a>
+            <button class="event-calendar" data-calendar type="button" hidden>Pridať svadbu do kalendára</button>
           </div>
-          <a class="button outline" data-route href="https://www.google.com/maps/dir/?api=1&amp;origin=Kostol%20Najsv%C3%A4tej%C5%A1ej%20Trojice%2C%20Sverepec&amp;destination=Kursalon%2C%20K%C3%BApele%20Nimnica&amp;travelmode=driving" target="_blank" rel="noopener noreferrer">Trasa z kostola do Kursalonu</a>
+          <a class="button event-rsvp" href="#rsvp">Potvrdiť účasť</a>
+          <a class="event-route" data-route href="https://www.google.com/maps/dir/?api=1&amp;origin=Kostol%20Najsv%C3%A4tej%C5%A1ej%20Trojice%2C%20Sverepec&amp;destination=Kursalon%2C%20K%C3%BApele%20Nimnica&amp;travelmode=driving" target="_blank" rel="noopener noreferrer">Trasa z obradu na hostinu</a>
         </div>
       </div>
     </section>

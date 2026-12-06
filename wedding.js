@@ -10,11 +10,13 @@ window.wedding = {
   allDay: true,
   replyDeadline: "",
   ceremony: {
+    time: "", // Po potvrdení zadajte napríklad "15:00".
     name: "Kostol Najsvätejšej Trojice",
     location: "Sverepec, 017 01",
     mapQuery: "Kostol Najsvätejšej Trojice, Sverepec"
   },
   reception: {
+    time: "", // Po potvrdení zadajte napríklad "17:00".
     name: "Kursalon",
     location: "Kúpele Nimnica 106, 020 71 Nimnica",
     mapQuery: "Kursalon, Kúpele Nimnica"
@@ -29,11 +31,6 @@ window.wedding = {
       alt: "Ilustračná fotografia svadobnej hostiny v záhrade"
     }
   },
-  schedule: [
-    { title: "Svadobný obrad", description: "Stretneme sa v Kostole Najsvätejšej Trojice vo Sverepci." },
-    { title: "Presun do Nimnice", description: "Po obrade sa presunieme zo Sverepca do Kursalonu v Kúpeľoch Nimnica." },
-    { title: "Svadobná hostina", description: "V Kursalone si spolu pripijeme a oslávime svadbu." }
-  ],
   faq: [
     { question: "Kde zaparkujem a kde sa dá ubytovať?", answer: "Podrobnosti o parkovaní a ubytovaní doplníme pred svadbou." },
     { question: "Chcete sa dohodnúť na menu?", answer: "Napíšte nám požiadavku do poznámky pri potvrdení účasti, aby sme ju mohli zohľadniť pri výbere menu." }

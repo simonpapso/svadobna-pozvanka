@@ -33,7 +33,9 @@ fill("[data-first]", wedding.firstName);
 fill("[data-second]", wedding.secondName);
 fill("[data-place-summary]", wedding.placeSummary);
 fill("[data-date]", weddingDate.format(start));
-document.querySelector("[data-date]").dateTime = calendarDate;
+document.querySelectorAll("[data-date]").forEach(element => {
+  element.dateTime = calendarDate;
+});
 if (wedding.replyDeadline) {
   const deadline = document.querySelector("[data-deadline]");
   deadline.dateTime = wedding.replyDeadline;
@@ -50,6 +52,8 @@ for (const mark of document.querySelectorAll("[data-monogram]")) {
 
 for (const section of document.querySelectorAll("[data-place]")) {
   const place = wedding[section.dataset.place];
+  section.querySelector("[data-event-time]").textContent = place.time ||
+    (section.dataset.place === "ceremony" ? "Čas obradu doplníme" : "Čas hostiny doplníme");
   section.querySelector("[data-place-name]").textContent = place.name;
   section.querySelector("[data-place-address]").textContent = place.location;
   section.querySelector("[data-map]").href = `https://www.google.com/maps/search/?api=1&query=${encodeURIComponent(place.mapQuery)}`;
@@ -64,20 +68,6 @@ document.querySelectorAll("[data-photo]").forEach(img => {
   img.alt = photo.alt;
   if (img.getAttribute("src") !== photo.src) img.src = photo.src;
 });
-
-const schedule = wedding.schedule.map(({ time, title, description }) => {
-  const item = document.createElement("li");
-  if (time) {
-    const clock = makeElement("time", time);
-    clock.dateTime = time;
-    item.append(clock);
-  }
-  const event = document.createElement("div");
-  event.append(makeElement("h3", title), makeElement("p", description));
-  item.append(event);
-  return item;
-});
-document.querySelector("#timeline").replaceChildren(...schedule);
 
 const questions = wedding.faq.map(({ question, answer }) => {
   const item = document.createElement("details");
@@ -157,9 +147,12 @@ function foldCalendarLine(line) {
   return folded;
 }
 
-const calendar = document.querySelector("#calendar");
-calendar.hidden = false;
-calendar.addEventListener("click", () => {
+document.querySelectorAll("[data-calendar]").forEach(calendar => {
+  calendar.hidden = false;
+  calendar.addEventListener("click", downloadCalendar);
+});
+
+function downloadCalendar() {
   const content = [
     "BEGIN:VCALENDAR", "VERSION:2.0", "PRODID:-//Svadobna pozvanka//SK",
     "BEGIN:VEVENT", `UID:svadba-${calendarDate}@${location.host || "local"}`,
@@ -175,7 +168,7 @@ calendar.addEventListener("click", () => {
   link.download = "svadba.ics";
   link.click();
   setTimeout(() => URL.revokeObjectURL(url), 1000);
-});
+}
 
 const form = document.querySelector("#reply-form");
 const party = document.querySelector("#party");
