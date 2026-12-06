@@ -250,12 +250,17 @@ h2 em { color: var(--olive); }
 .course-list dd { margin: .32rem 0 0; color: var(--green); font: 400 clamp(1.1rem, 2vw, 1.4rem)/1.4 var(--serif); }
 
 .dress { background: var(--white); border-bottom: 1px solid var(--line); }
-.dress-inner { align-items: center; }
+.dress-inner { align-items: center; row-gap: 2.5rem; }
 .dress-inner h2 { margin-top: 0; font-size: clamp(2.55rem, 4.55vw, 4.4rem); text-wrap: balance; }
 .dress-inner .section-lead > p { max-width: 27rem; }
 .dress-palette { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: clamp(.45rem, 1.5vw, 1.3rem); margin: 0; padding: 0; list-style: none; }
 .dress-palette li { display: grid; justify-items: center; align-content: start; gap: .7rem; color: var(--muted); font-size: .875rem; line-height: 1.35; text-align: center; }
 .dress-swatch { display: block; width: min(100%, 6.5rem); aspect-ratio: 1; border: 1px solid rgb(37 45 35 / 16%); border-radius: 50%; background: var(--swatch); }
+.dress-illustration { grid-column: 1 / -1; width: min(100%, 66rem); justify-self: center; }
+.dress-illustration a { display: block; cursor: zoom-in; border-radius: .25rem; }
+.dress-illustration img { height: auto; object-fit: contain; }
+.dress-illustration figcaption { margin-top: 1rem; text-align: center; color: var(--muted); font-size: .85rem; text-wrap: balance; }
+.dress-illustration figcaption span { display: block; margin-top: .2rem; font-size: .8rem; }
 
 .faq-list { border-top: 1px solid var(--line); }
 details { border-bottom: 1px solid var(--line); }
