@@ -11,7 +11,7 @@
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&amp;family=Playfair+Display:ital,wght@0,400;0,500;1,400&amp;display=swap" rel="stylesheet">
   <link rel="preload" href="./assets/fonts/GreatVibes-Regular.ttf" as="font" type="font/ttf" crossorigin>
-  <link rel="stylesheet" href="./styles.css?v=27">
+  <link rel="stylesheet" href="./styles.css?v=28">
   <script src="./wedding.js?v=5" defer></script>
   <script src="./app.js?v=5" defer></script>
 </head>
@@ -54,30 +54,29 @@
         <img class="hero-photo" data-photo="couple" src="https://images.pexels.com/photos/5086370/pexels-photo-5086370.jpeg?auto=compress&amp;cs=tinysrgb&amp;w=2000" alt="" fetchpriority="high" width="2000" height="1333">
       </div>
       <div class="opening-content">
-        <section class="hero paper-torn-bottom" aria-labelledby="names">
-          <div class="wrap hero-inner">
-            <div class="hero-copy">
-              <p class="eyebrow">Svadobná pozvánka</p>
-              <h1 id="names" aria-label="Janka a Šimon"><span data-first>Janka</span><wbr><span class="name-pair"><em>&amp;</em><span data-second>Šimon</span></span></h1>
-              <p class="hero-date"><time data-date datetime="2027-06-19">19. júna 2027</time><span aria-hidden="true">·</span><span data-place-summary>Sverepec a Nimnica</span></p>
+        <section class="hero-countdown" aria-labelledby="names">
+          <div class="hero">
+            <div class="wrap hero-inner">
+              <div class="hero-copy">
+                <p class="eyebrow">Svadobná pozvánka</p>
+                <h1 id="names" aria-label="Janka a Šimon"><span data-first>Janka</span><wbr><span class="name-pair"><em>&amp;</em><span data-second>Šimon</span></span></h1>
+                <p class="hero-date"><time data-date datetime="2027-06-19">19. júna 2027</time><span aria-hidden="true">·</span><span data-place-summary>Sverepec a Nimnica</span></p>
+              </div>
+            </div>
+            <span class="hero-countdown-garland" aria-hidden="true"></span>
+          </div>
+
+          <div class="countdown paper-torn-bottom" data-countdown hidden>
+            <div class="wrap countdown-inner" role="timer" aria-label="Odpočet do svadby">
+              <p>Do <em>svadobného dňa</em> zostáva</p>
+              <div class="count-units">
+                <span><b data-days>–</b> dní</span>
+                <span><b data-hours>–</b> hodín</span>
+                <span><b data-minutes>–</b> minút</span>
+              </div>
             </div>
           </div>
         </section>
-
-        <div class="mediterranean-divider paper-torn-bottom" aria-hidden="true">
-          <img src="./assets/mediterranean-garland.png" alt="" width="2172" height="724" decoding="async">
-        </div>
-
-        <div class="countdown paper-torn-bottom" data-countdown hidden>
-          <div class="wrap countdown-inner" role="timer" aria-label="Odpočet do svadby">
-            <p>Do <em>svadobného dňa</em> zostáva</p>
-            <div class="count-units">
-              <span><b data-days>–</b> dní</span>
-              <span><b data-hours>–</b> hodín</span>
-              <span><b data-minutes>–</b> minút</span>
-            </div>
-          </div>
-        </div>
 
         <section class="event-section" aria-label="Obrad a hostina">
           <article id="program" class="event-block" aria-labelledby="ceremony-title" data-place="ceremony">
