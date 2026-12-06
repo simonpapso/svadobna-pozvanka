@@ -292,6 +292,21 @@ h2 em { color: var(--olive); }
     url("./assets/torn-paper.svg") bottom left / 640px 24px repeat-x;
 }
 
+/* The collage itself forms both torn edges of the countdown banner. */
+.paper-torn-both {
+  position: relative;
+  z-index: 2;
+  margin-block: -24px;
+  -webkit-mask:
+    linear-gradient(#000 0 0) center / 100% calc(100% - 46px) no-repeat,
+    url("./assets/torn-paper-top.svg") top left / 640px 24px repeat-x,
+    url("./assets/torn-paper.svg") bottom left / 640px 24px repeat-x;
+  mask:
+    linear-gradient(#000 0 0) center / 100% calc(100% - 46px) no-repeat,
+    url("./assets/torn-paper-top.svg") top left / 640px 24px repeat-x,
+    url("./assets/torn-paper.svg") bottom left / 640px 24px repeat-x;
+}
+
 .story {
   position: relative;
   isolation: isolate;
