@@ -11,7 +11,7 @@
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&amp;family=Playfair+Display:ital,wght@0,400;0,500;1,400&amp;display=swap" rel="stylesheet">
   <link rel="preload" href="./assets/fonts/GreatVibes-Regular.ttf" as="font" type="font/ttf" crossorigin>
-  <link rel="stylesheet" href="./styles.css?v=23">
+  <link rel="stylesheet" href="./styles.css?v=24">
   <script src="./wedding.js?v=5" defer></script>
   <script src="./app.js?v=5" defer></script>
 </head>
@@ -49,72 +49,78 @@
     </div>
   </header>
   <main id="uvod">
-    <section class="hero paper-torn-bottom" aria-labelledby="names">
-      <img class="hero-photo" data-photo="couple" src="https://images.pexels.com/photos/5086370/pexels-photo-5086370.jpeg?auto=compress&amp;cs=tinysrgb&amp;w=2000" alt="Ilustračná svadobná fotografia páru na lúke" fetchpriority="high" width="2000" height="1333">
-      <div class="wrap hero-inner">
-        <div class="hero-copy">
-          <p class="eyebrow">Svadobná pozvánka</p>
-          <h1 id="names" aria-label="Janka a Šimon"><span data-first>Janka</span><wbr><span class="name-pair"><em>&amp;</em><span data-second>Šimon</span></span></h1>
-          <p class="hero-date"><time data-date datetime="2027-06-19">19. júna 2027</time><span aria-hidden="true">·</span><span data-place-summary>Sverepec a Nimnica</span></p>
-        </div>
+    <div class="opening-scenes">
+      <div class="opening-backdrop" aria-hidden="true">
+        <img class="hero-photo" data-photo="couple" src="https://images.pexels.com/photos/5086370/pexels-photo-5086370.jpeg?auto=compress&amp;cs=tinysrgb&amp;w=2000" alt="" fetchpriority="high" width="2000" height="1333">
       </div>
-    </section>
+      <div class="opening-content">
+        <section class="hero paper-torn-bottom" aria-labelledby="names">
+          <div class="wrap hero-inner">
+            <div class="hero-copy">
+              <p class="eyebrow">Svadobná pozvánka</p>
+              <h1 id="names" aria-label="Janka a Šimon"><span data-first>Janka</span><wbr><span class="name-pair"><em>&amp;</em><span data-second>Šimon</span></span></h1>
+              <p class="hero-date"><time data-date datetime="2027-06-19">19. júna 2027</time><span aria-hidden="true">·</span><span data-place-summary>Sverepec a Nimnica</span></p>
+            </div>
+          </div>
+        </section>
 
-    <div class="countdown" data-countdown hidden>
-      <div class="wrap countdown-inner" role="timer" aria-label="Odpočet do svadby">
-        <p>Do <em>svadobného dňa</em> zostáva</p>
-        <div class="count-units">
-          <span><b data-days>–</b> dní</span>
-          <span><b data-hours>–</b> hodín</span>
-          <span><b data-minutes>–</b> minút</span>
+        <div class="countdown paper-torn-bottom" data-countdown hidden>
+          <div class="wrap countdown-inner" role="timer" aria-label="Odpočet do svadby">
+            <p>Do <em>svadobného dňa</em> zostáva</p>
+            <div class="count-units">
+              <span><b data-days>–</b> dní</span>
+              <span><b data-hours>–</b> hodín</span>
+              <span><b data-minutes>–</b> minút</span>
+            </div>
+          </div>
         </div>
+
+        <section class="event-section" aria-label="Obrad a hostina">
+          <article id="program" class="event-block" aria-labelledby="ceremony-title" data-place="ceremony">
+            <div class="wrap event-row">
+              <div class="event-picture">
+                <img data-photo="couple" src="https://images.pexels.com/photos/5086370/pexels-photo-5086370.jpeg?auto=compress&amp;cs=tinysrgb&amp;w=2000" alt="Ilustračná svadobná fotografia páru na lúke" loading="lazy" width="1200" height="900">
+              </div>
+              <div class="event-copy">
+                <p class="eyebrow">Náš svadobný deň</p>
+                <h2 id="ceremony-title">Svadobný <em>obrad</em></h2>
+                <p class="event-date"><time data-date datetime="2027-06-19">19. júna 2027</time></p>
+                <p class="event-time" data-event-time>Čas obradu doplníme</p>
+                <h3 data-place-name>Kostol Najsvätejšej Trojice</h3>
+                <p class="event-address" data-place-address>Sverepec, 017 01</p>
+                <div class="event-links">
+                  <a data-map href="https://www.google.com/maps/search/?api=1&amp;query=Kostol%20Najsv%C3%A4tej%C5%A1ej%20Trojice%2C%20Sverepec" target="_blank" rel="noopener noreferrer">Zobraziť mapu<span class="sr-only"> obradu</span></a>
+                  <button class="event-calendar" data-calendar type="button" hidden>Pridať svadbu do kalendára</button>
+                </div>
+                <a class="button event-rsvp" href="#rsvp">Potvrdiť účasť</a>
+              </div>
+            </div>
+          </article>
+
+          <article id="miesto" class="event-block event-block-reverse" aria-labelledby="reception-title" data-place="reception">
+            <div class="wrap event-row">
+              <div class="event-picture">
+                <img data-photo="venue" src="https://images.pexels.com/photos/15283448/pexels-photo-15283448.jpeg?auto=compress&amp;cs=tinysrgb&amp;w=1050" alt="Ilustračná fotografia svadobnej hostiny v záhrade" loading="lazy" width="1200" height="900">
+              </div>
+              <div class="event-copy">
+                <p class="eyebrow">Spoločná oslava</p>
+                <h2 id="reception-title">Svadobná <em>hostina</em></h2>
+                <p class="event-date"><time data-date datetime="2027-06-19">19. júna 2027</time></p>
+                <p class="event-time" data-event-time>Čas hostiny doplníme</p>
+                <h3 data-place-name>Kursalon</h3>
+                <p class="event-address" data-place-address>Kúpele Nimnica 106, 020 71 Nimnica</p>
+                <div class="event-links">
+                  <a data-map href="https://www.google.com/maps/search/?api=1&amp;query=Kursalon%2C%20K%C3%BApele%20Nimnica" target="_blank" rel="noopener noreferrer">Zobraziť mapu<span class="sr-only"> hostiny</span></a>
+                  <button class="event-calendar" data-calendar type="button" hidden>Pridať svadbu do kalendára</button>
+                </div>
+                <a class="button event-rsvp" href="#rsvp">Potvrdiť účasť</a>
+                <a class="event-route" data-route href="https://www.google.com/maps/dir/?api=1&amp;origin=Kostol%20Najsv%C3%A4tej%C5%A1ej%20Trojice%2C%20Sverepec&amp;destination=Kursalon%2C%20K%C3%BApele%20Nimnica&amp;travelmode=driving" target="_blank" rel="noopener noreferrer">Trasa z obradu na hostinu</a>
+              </div>
+            </div>
+          </article>
+        </section>
       </div>
     </div>
-
-    <section class="event-section" aria-label="Obrad a hostina">
-      <article id="program" class="event-block" aria-labelledby="ceremony-title" data-place="ceremony">
-        <div class="wrap event-row">
-          <div class="event-picture">
-            <img data-photo="couple" src="https://images.pexels.com/photos/5086370/pexels-photo-5086370.jpeg?auto=compress&amp;cs=tinysrgb&amp;w=2000" alt="Ilustračná svadobná fotografia páru na lúke" loading="lazy" width="1200" height="900">
-          </div>
-          <div class="event-copy">
-            <p class="eyebrow">Náš svadobný deň</p>
-            <h2 id="ceremony-title">Svadobný <em>obrad</em></h2>
-            <p class="event-date"><time data-date datetime="2027-06-19">19. júna 2027</time></p>
-            <p class="event-time" data-event-time>Čas obradu doplníme</p>
-            <h3 data-place-name>Kostol Najsvätejšej Trojice</h3>
-            <p class="event-address" data-place-address>Sverepec, 017 01</p>
-            <div class="event-links">
-              <a data-map href="https://www.google.com/maps/search/?api=1&amp;query=Kostol%20Najsv%C3%A4tej%C5%A1ej%20Trojice%2C%20Sverepec" target="_blank" rel="noopener noreferrer">Zobraziť mapu<span class="sr-only"> obradu</span></a>
-              <button class="event-calendar" data-calendar type="button" hidden>Pridať svadbu do kalendára</button>
-            </div>
-            <a class="button event-rsvp" href="#rsvp">Potvrdiť účasť</a>
-          </div>
-        </div>
-      </article>
-
-      <article id="miesto" class="event-block event-block-reverse" aria-labelledby="reception-title" data-place="reception">
-        <div class="wrap event-row">
-          <div class="event-picture">
-            <img data-photo="venue" src="https://images.pexels.com/photos/15283448/pexels-photo-15283448.jpeg?auto=compress&amp;cs=tinysrgb&amp;w=1050" alt="Ilustračná fotografia svadobnej hostiny v záhrade" loading="lazy" width="1200" height="900">
-          </div>
-          <div class="event-copy">
-            <p class="eyebrow">Spoločná oslava</p>
-            <h2 id="reception-title">Svadobná <em>hostina</em></h2>
-            <p class="event-date"><time data-date datetime="2027-06-19">19. júna 2027</time></p>
-            <p class="event-time" data-event-time>Čas hostiny doplníme</p>
-            <h3 data-place-name>Kursalon</h3>
-            <p class="event-address" data-place-address>Kúpele Nimnica 106, 020 71 Nimnica</p>
-            <div class="event-links">
-              <a data-map href="https://www.google.com/maps/search/?api=1&amp;query=Kursalon%2C%20K%C3%BApele%20Nimnica" target="_blank" rel="noopener noreferrer">Zobraziť mapu<span class="sr-only"> hostiny</span></a>
-              <button class="event-calendar" data-calendar type="button" hidden>Pridať svadbu do kalendára</button>
-            </div>
-            <a class="button event-rsvp" href="#rsvp">Potvrdiť účasť</a>
-            <a class="event-route" data-route href="https://www.google.com/maps/dir/?api=1&amp;origin=Kostol%20Najsv%C3%A4tej%C5%A1ej%20Trojice%2C%20Sverepec&amp;destination=Kursalon%2C%20K%C3%BApele%20Nimnica&amp;travelmode=driving" target="_blank" rel="noopener noreferrer">Trasa z obradu na hostinu</a>
-          </div>
-        </div>
-      </article>
-    </section>
 
     <section id="nas-pribeh" class="story" aria-labelledby="story-title">
       <span class="paper-edge" aria-hidden="true"></span>
