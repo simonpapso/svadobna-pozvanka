@@ -269,15 +269,19 @@ h2 em { color: var(--olive); }
 .story::before, .story::after {
   content: "";
   position: absolute;
-  z-index: -1;
-  width: clamp(8rem, 19vw, 17rem);
-  aspect-ratio: 1.6;
-  background: url("./assets/summer-botanical.svg") center / contain no-repeat;
   pointer-events: none;
-  opacity: .45;
 }
-.story::before { left: -2rem; top: .25rem; transform: rotate(155deg); }
-.story::after { right: -2rem; bottom: .25rem; transform: rotate(-15deg); }
+.story::before {
+  z-index: -2;
+  inset: -14px;
+  background: url("./assets/story-flowers.png") center 55% / cover no-repeat;
+  filter: blur(4px);
+}
+.story::after {
+  z-index: -1;
+  inset: 0;
+  background: linear-gradient(90deg, rgb(255 253 248 / 65%), rgb(255 253 248 / 88%) 35%, rgb(255 253 248 / 88%) 65%, rgb(255 253 248 / 65%));
+}
 .story-inner { position: relative; max-width: 46rem; }
 .story-ornament { display: block; margin-bottom: 1.1rem; color: var(--olive); font: 400 1.7rem/1.2 var(--script); }
 .story-ornament i { padding-inline: .15em; font-size: .75em; }
@@ -371,7 +375,8 @@ footer .brand { display: inline-block; margin-bottom: .6rem; }
   h1 { font-size: clamp(2.9rem, 12vw, 5.25rem); margin-block: .65rem .85rem; }
 }
 @media (max-width: 690px) {
-  .story::before, .story::after { opacity: .3; }
+  .story::before { background-position: 25% center; }
+  .story::after { background: rgb(255 253 248 / 74%); }
   :root { --header-height: 4.25rem; }
   .wrap, .header-inner { width: calc(100% - 2.5rem); }
   .menu-toggle { display: inline-block; background: rgb(248 244 234 / 55%); }
