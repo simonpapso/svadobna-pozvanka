@@ -257,6 +257,7 @@ h2 em { color: var(--olive); }
   pointer-events: none;
 }
 .paper-edge-bottom { inset: auto 0 -1px; transform: rotate(180deg); }
+.hero > .paper-edge { z-index: 2; }
 
 .story {
   position: relative;
@@ -310,7 +311,7 @@ h2 em { color: var(--olive); }
 .course-list dt { color: var(--olive); font-size: .875rem; font-weight: 700; letter-spacing: .12em; line-height: 1.4; text-transform: uppercase; }
 .course-list dd { margin: .32rem 0 0; color: var(--green); font: 400 clamp(1.1rem, 2vw, 1.4rem)/1.4 var(--serif); }
 
-.dress { background: #fafbf8; }
+.dress { position: relative; background: #fafbf8; }
 .dress-inner { align-items: center; row-gap: 4rem; }
 .dress-inner h2 { margin-top: 0; font-size: clamp(2.55rem, 4.55vw, 4.4rem); text-wrap: balance; }
 .dress-inner .section-lead > p { max-width: 27rem; }
