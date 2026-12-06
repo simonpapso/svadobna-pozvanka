@@ -341,14 +341,14 @@ h2 em { color: var(--olive); }
 }
 .story::before {
   z-index: -2;
-  inset: -14px;
-  background: url("./assets/story-flowers.png") center 55% / cover no-repeat;
-  filter: blur(4px);
+  inset: -4px;
+  background: url("./assets/story-flowers-clear.png") center 55% / cover no-repeat;
+  filter: blur(.8px);
 }
 .story::after {
   z-index: -1;
   inset: 0;
-  background: linear-gradient(90deg, rgb(255 253 248 / 65%), rgb(255 253 248 / 88%) 35%, rgb(255 253 248 / 88%) 65%, rgb(255 253 248 / 65%));
+  background: linear-gradient(90deg, rgb(255 253 248 / 45%), rgb(255 253 248 / 80%) 35%, rgb(255 253 248 / 80%) 65%, rgb(255 253 248 / 45%));
 }
 .story-inner { position: relative; max-width: 46rem; }
 .story-ornament { display: block; margin-bottom: 1.1rem; color: var(--olive); font: 400 1.7rem/1.2 var(--script); }
@@ -445,7 +445,7 @@ footer .brand { display: inline-block; margin-bottom: .6rem; }
 }
 @media (max-width: 690px) {
   .story::before { background-position: 25% center; }
-  .story::after { background: rgb(255 253 248 / 74%); }
+  .story::after { background: rgb(255 253 248 / 68%); }
   :root { --header-height: 4.25rem; }
   .wrap, .header-inner { width: calc(100% - 2.5rem); }
   .menu-toggle { display: inline-block; background: rgb(248 244 234 / 55%); }
