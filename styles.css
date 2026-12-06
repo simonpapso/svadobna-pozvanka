@@ -230,18 +230,20 @@ h1 em { margin-inline: .2em .25em; color: var(--olive); font-size: .62em; letter
 .primary:disabled { opacity: .72; cursor: wait; }
 
 .mediterranean-divider {
-  --divider-height: clamp(5rem, 12vw, 11rem);
+  --divider-height: clamp(6rem, 18vw, 14rem);
   position: relative;
-  z-index: 3;
+  z-index: 2;
   height: var(--divider-height);
-  margin-block: calc(var(--divider-height) * -.5);
+  margin: 0 0 -24px;
+  overflow: hidden;
+  background: #fff;
   pointer-events: none;
 }
 .mediterranean-divider img {
   position: absolute;
   top: 50%;
   left: 50%;
-  width: min(100%, 64rem);
+  width: min(100%, 60rem);
   height: auto;
   object-fit: contain;
   transform: translate(-50%, -50%);
@@ -253,7 +255,7 @@ h1 em { margin-inline: .2em .25em; color: var(--olive); font-size: .62em; letter
     url("./assets/countdown-mediterranean.png") center 55% / cover no-repeat,
     #fffdf8;
 }
-.countdown-inner { min-height: 13rem; padding-top: 3.5rem; display: flex; justify-content: space-between; align-items: center; gap: 1.4rem; }
+.countdown-inner { min-height: 10rem; display: flex; justify-content: space-between; align-items: center; gap: 1.4rem; }
 .countdown-inner p { font: 400 clamp(1.35rem, 2.35vw, 1.85rem)/1.25 var(--serif); color: var(--green); }
 .count-units { display: flex; align-items: baseline; gap: clamp(1.15rem, 4.5vw, 3.6rem); white-space: nowrap; }
 .count-units span { font-size: .9rem; color: var(--muted); }
@@ -456,7 +458,7 @@ footer .brand { display: inline-block; margin-bottom: .6rem; }
     box-shadow: 0 .3rem 1rem rgb(37 45 35 / 12%);
   }
   .header-inner:has(.menu-toggle:not([hidden])) nav:not(.is-open) { display: none; }
-  .countdown-inner { min-height: 0; align-items: flex-start; flex-direction: column; gap: 1.1rem; padding-block: 3.5rem 2rem; }
+  .countdown-inner { min-height: 0; align-items: flex-start; flex-direction: column; gap: 1.1rem; padding-block: 2rem; }
   .section, .event-row, .reply-inner { grid-template-columns: 1fr; gap: 1.8rem; }
   .event-block-reverse .event-picture { order: 0; }
   .section-lead h2 br, .reply-copy h2 br { display: none; }
