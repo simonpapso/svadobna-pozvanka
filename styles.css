@@ -274,7 +274,17 @@ h2 em { color: var(--olive); }
   pointer-events: none;
 }
 .paper-edge-bottom { inset: auto 0 -1px; transform: rotate(180deg); }
-.hero > .paper-edge { z-index: 2; }
+/* Clip the section itself so the next background meets the torn edge directly. */
+.paper-torn-bottom {
+  z-index: 1;
+  margin-bottom: -24px;
+  -webkit-mask:
+    linear-gradient(#000 0 0) top / 100% calc(100% - 23px) no-repeat,
+    url("./assets/torn-paper.svg") bottom left / 640px 24px repeat-x;
+  mask:
+    linear-gradient(#000 0 0) top / 100% calc(100% - 23px) no-repeat,
+    url("./assets/torn-paper.svg") bottom left / 640px 24px repeat-x;
+}
 
 .story {
   position: relative;
