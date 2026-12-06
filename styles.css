@@ -212,8 +212,13 @@ h1 em { margin-inline: .2em .25em; color: var(--olive); font-size: .62em; letter
 .primary:hover { background: #455743; }
 .primary:disabled { opacity: .72; cursor: wait; }
 
-.countdown { background: #fff; }
-.countdown-inner { min-height: 9rem; display: flex; justify-content: space-between; align-items: center; gap: 1.4rem; }
+.countdown {
+  background:
+    linear-gradient(90deg, rgb(255 253 248 / 87%), rgb(255 253 248 / 78%), rgb(255 253 248 / 87%)),
+    url("./assets/countdown-mediterranean.png") center 55% / cover no-repeat,
+    #fffdf8;
+}
+.countdown-inner { min-height: 12rem; display: flex; justify-content: space-between; align-items: center; gap: 1.4rem; }
 .countdown-inner p { font: 400 clamp(1.35rem, 2.35vw, 1.85rem)/1.25 var(--serif); color: var(--green); }
 .count-units { display: flex; align-items: baseline; gap: clamp(1.15rem, 4.5vw, 3.6rem); white-space: nowrap; }
 .count-units span { font-size: .9rem; color: var(--muted); }
@@ -322,8 +327,6 @@ h2 em { color: var(--olive); }
 .dress-illustration { grid-column: 1 / -1; width: min(100%, 66rem); justify-self: center; }
 .dress-illustration a { display: block; cursor: zoom-in; border-radius: .25rem; }
 .dress-illustration img { height: auto; object-fit: contain; }
-.dress-illustration figcaption { margin-top: 1rem; text-align: center; color: var(--muted); font-size: .85rem; text-wrap: balance; }
-.dress-illustration figcaption span { display: block; margin-top: .2rem; font-size: .8rem; }
 
 .faq-list { border-top: 1px solid var(--line); }
 details { border-bottom: 1px solid var(--line); }
@@ -393,7 +396,7 @@ footer .brand { display: inline-block; margin-bottom: .6rem; }
     box-shadow: 0 .3rem 1rem rgb(37 45 35 / 12%);
   }
   .header-inner:has(.menu-toggle:not([hidden])) nav:not(.is-open) { display: none; }
-  .countdown-inner { min-height: 0; align-items: flex-start; flex-direction: column; gap: .85rem; padding-block: 1.2rem; }
+  .countdown-inner { min-height: 0; align-items: flex-start; flex-direction: column; gap: 1.1rem; padding-block: 2.5rem; }
   .section, .event-row, .reply-inner { grid-template-columns: 1fr; gap: 1.8rem; }
   .event-block-reverse .event-picture { order: 0; }
   .section-lead h2 br, .reply-copy h2 br { display: none; }
