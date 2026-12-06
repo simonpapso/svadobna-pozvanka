@@ -18,7 +18,7 @@
   --line: #d5d5c2;
   --header-height: 5.05rem;
   --section-space: clamp(3rem, 5.5vw, 5rem);
-  --garland-height: clamp(7rem, 10vw, 9.5rem);
+  --garland-height: clamp(5rem, 7vw, 6.5rem);
   --serif: "Playfair Display", Georgia, serif;
   --sans: "DM Sans", system-ui, sans-serif;
   --script: "Great Vibes", "Playfair Display", Georgia, serif;
@@ -235,7 +235,8 @@ h1 em { margin-inline: .2em .25em; color: var(--olive); font-size: .62em; letter
   inset: auto 0 calc(var(--garland-height) * -.5);
   z-index: 2;
   height: var(--garland-height);
-  background: url("./assets/mediterranean-border-straight.png") center / clamp(54rem, 85vw, 74rem) auto repeat-x;
+  background: url("./assets/floral-divider-natural.png") center / clamp(48rem, 78vw, 64rem) auto repeat-x;
+  opacity: .8;
   pointer-events: none;
 }
 .section-garland-top { top: calc(var(--garland-height) * -.5); bottom: auto; }
