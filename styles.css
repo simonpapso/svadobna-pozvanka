@@ -337,7 +337,8 @@ h2 em { color: var(--olive); }
   transform: translate3d(0, var(--photo-shift, 0px), 0);
   will-change: transform;
 }
-.photo-divider-couple img { object-position: center 42%; }
+.photo-divider-couple { height: clamp(20rem, 56vw, 72rem); }
+.photo-divider-couple img { object-position: 45% 75%; }
 
 .story {
   position: relative;
