@@ -33,8 +33,8 @@ GitHub Pages publikuje koreň vetvy `main`. Na lokálny náhľad môžete otvori
 | [Joy](https://withjoy.com/wedding-website/) | RSVP zahŕňa účasť a požiadavky k jedlu. Formulár sa preto pýta na účasť, veľkosť skupiny a voliteľnú poznámku. |
 | [Zola](https://www.zola.com/wedding-planning/website) | Informácie o obrade, doprave a ubytovaní sú súčasťou webu pre hostí. Pozvánka má harmonogram a samostatnú sekciu praktických otázok. |
 
-## Ilustračné fotografie
+## Fotografie
 
 - [Svadobný pár na lúke — Pexels](https://www.pexels.com/photo/elegant-wedding-couple-standing-on-foggy-hill-5086370/)
-- [Svadobný stôl v záhrade — Pexels](https://www.pexels.com/photo/photo-of-a-wedding-table-in-the-garden-15283448/)
+- [Svadobná sála Kursalonu v Nimnici — Svadba od Zážitkárov](https://svadbaodzazitkarov.sk/oblubeny-priestor-kursalon-nimnica/#gallery-1)
 - [Licencia Pexels](https://www.pexels.com/license/)

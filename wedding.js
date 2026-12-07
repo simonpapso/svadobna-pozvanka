@@ -31,8 +31,8 @@ window.wedding = {
       alt: "Ilustračná svadobná fotografia páru na lúke"
     },
     venue: {
-      src: "https://images.pexels.com/photos/15283448/pexels-photo-15283448.jpeg?auto=compress&cs=tinysrgb&w=1050",
-      alt: "Ilustračná fotografia svadobnej hostiny v záhrade"
+      src: "./assets/svadobna-hostina.jpg",
+      alt: "Svadobná sála Kursalonu v Nimnici s prestretými stolmi a sklenenými lustrami"
     }
   },
   faq: [

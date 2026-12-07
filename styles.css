@@ -274,6 +274,7 @@ h2 em { color: var(--olive); }
 .event-row { display: grid; grid-template-columns: 1fr 1fr; align-items: center; gap: clamp(2rem, 6vw, 6rem); }
 .event-picture { padding: 0; }
 .event-picture img { height: auto; aspect-ratio: 4 / 3; background: var(--sage); }
+.event-picture img[data-photo="venue"] { aspect-ratio: auto; }
 .event-block-reverse .event-picture { order: 2; }
 .event-copy { padding-block: 1rem; text-align: center; }
 .event-copy .eyebrow { justify-content: center; font-size: .75rem; }
