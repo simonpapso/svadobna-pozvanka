@@ -435,7 +435,6 @@ footer::before {
   pointer-events: none;
 }
 footer .brand { display: inline-block; margin-bottom: .6rem; }
-.demo-notice { margin-top: .45rem; font-size: .875rem; color: var(--muted); }
 
 @media (max-width: 900px) {
   .wrap, .header-inner { width: calc(100% - 4rem); }

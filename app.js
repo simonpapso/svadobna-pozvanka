@@ -178,7 +178,6 @@ const partyField = document.querySelector("#party-field");
 const submit = form.querySelector("button[type=submit]");
 const status = document.querySelector("#reply-status");
 const acceptingReplies = !wedding.rsvp.demo && /^https:\/\//i.test(wedding.rsvp.endpoint);
-document.querySelector("#demo-notice").hidden = !wedding.rsvp.demo;
 
 if (acceptingReplies) {
   document.querySelector("#form-note").textContent = "Tieto údaje použijeme na organizáciu svadby.";
