@@ -45,13 +45,12 @@ window.wedding = {
       ]
     },
     {
-      question: "Ubytovanie a parkovanie",
-      answer: [
-        "Ak by ste po oslave radi zostali na noc v areáli kúpeľov Nimnica, dajte nám, prosím, vopred vedieť. Náklady na ubytovanie si hostia hradia individuálne.",
-        "Podrobnosti o parkovaní doplníme pred svadbou."
-      ]
+      question: "Ubytovanie",
+      answer: "Ak by ste po oslave radi zostali na noc v areáli kúpeľov Nimnica, dajte nám, prosím, vopred vedieť. Náklady na ubytovanie si hostia hradia individuálne."
     },
-    { question: "Stravovanie", answer: "Stravovacie obmedzenia alebo alergie nám, prosím, oznámte vopred, aby sme ich mohli zohľadniť pri výbere menu." }
+    { question: "Stravovanie", answer: "Stravovacie obmedzenia alebo alergie nám, prosím, oznámte vopred, aby sme ich mohli zohľadniť pri výbere menu." },
+    { question: "Parkovanie", answer: "Podrobnosti o parkovaní doplníme pred svadbou." },
+    { question: "Doprava", answer: "Podrobnosti o doprave do kostola aj o presune z kostola na hostinu vám upresníme pred svadbou." }
   ],
   rsvp: {
     demo: true,
