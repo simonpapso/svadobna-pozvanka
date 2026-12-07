@@ -2,7 +2,7 @@
 
 Jednostránková slovenská pozvánka s programom, odpočtom, mapou, kalendárom, otázkami pre hostí a formulárom na potvrdenie účasti. Projekt používa HTML, CSS a JavaScript bez inštalácie balíkov.
 
-[Otvoriť živú ukážku](https://simonpapso.github.io/svadobna-pozvanka/)
+[Doména svadobnej pozvánky](https://jankaasimon.sk/)
 
 ## Ako vložiť vlastné údaje
 
@@ -26,6 +26,8 @@ GitHub Pages aj zdrojový repozitár tejto ukážky sú verejné. Pri úpravách
 ## Nasadenie
 
 GitHub Pages publikuje koreň vetvy `main`. Na lokálny náhľad môžete otvoriť `index.html` v prehliadači. Pre lokálny HTTP náhľad stačí ľubovoľný statický server v koreňovom priečinku projektu.
+
+Vlastnú doménu `jankaasimon.sk` určuje súbor [CNAME](CNAME). Hodnoty DNS pre Websupport a postup overenia sú v [návode na pripojenie domény](docs/websupport-dns.md).
 
 ## Porovnanie svadobných webov
 
