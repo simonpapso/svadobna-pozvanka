@@ -26,9 +26,9 @@ window.wedding = {
       src: "./assets/titulna-praha.jpg",
       alt: "Janka a Šimon pri západe slnka s výhľadom na Prahu"
     },
-    couple: {
-      src: "https://images.pexels.com/photos/5086370/pexels-photo-5086370.jpeg?auto=compress&cs=tinysrgb&w=2000",
-      alt: "Ilustračná svadobná fotografia páru na lúke"
+    ceremony: {
+      src: "./assets/svadobny-obrad-kostol.jpg",
+      alt: "Kostol Najsvätejšej Trojice vo Sverepci so zvonicou a schodiskom"
     },
     venue: {
       src: "./assets/svadobna-hostina.jpg",
