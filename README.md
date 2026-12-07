@@ -13,6 +13,8 @@ Jednostránková slovenská pozvánka s programom, odpočtom, mapou, kalendárom
 
 ## Potvrdenie účasti
 
+Sekcia potvrdenia účasti aj tri odkazy na ňu sú dočasne skryté atribútom `hidden` v [index.html](index.html). Na ich obnovenie odstráňte tento atribút zo sekcie `#rsvp` a odkazov s `href="#rsvp"`.
+
 Ukážkový režim formulára umožňuje vyskúšať jeho správanie. Údaje sa neposielajú ani neukladajú.
 
 Na prijímanie odpovedí si vytvorte formulár v službe, ako je [Formspree](https://formspree.io/), alebo pripojte vlastný HTTPS endpoint. Vo [wedding.js](wedding.js) zadajte jeho adresu do `rsvp.endpoint`, nastavte `rsvp.demo` na `false` a podľa potreby upravte `maxGuests`. Endpoint má akceptovať požiadavku POST s JSON poliami `name`, `attendance`, `partySize` a `note`. Pri odmietnutí účasti je `partySize` nula. Pri úspešnom prijatí odpovede endpoint vráti stav 2xx a pri inej doméne musí povoliť požiadavky z domény pozvánky cez CORS. Overte doručenie testovacej odpovede pred rozoslaním.

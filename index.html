@@ -12,7 +12,7 @@
   <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&amp;family=Playfair+Display:ital,wght@0,400;0,500;1,400&amp;display=swap" rel="stylesheet">
   <link rel="preload" href="./assets/fonts/GreatVibes-Regular.ttf" as="font" type="font/ttf" crossorigin>
   <link rel="stylesheet" href="./styles.css?v=38">
-  <script src="./wedding.js?v=9" defer></script>
+  <script src="./wedding.js?v=10" defer></script>
   <script src="./app.js?v=5" defer></script>
 </head>
 <body>
@@ -44,7 +44,7 @@
         <a href="#menu-hostiny">Menu hostiny</a>
         <a href="#oblecenie">Oblečenie</a>
         <a href="#otazky">Otázky</a>
-        <a class="nav-reply" href="#rsvp">Potvrdiť účasť</a>
+        <a class="nav-reply" href="#rsvp" hidden>Potvrdiť účasť</a>
       </nav>
     </div>
   </header>
@@ -91,7 +91,7 @@
                   <a data-map href="https://www.google.com/maps/search/?api=1&amp;query=Kostol%20Najsv%C3%A4tej%C5%A1ej%20Trojice%2C%20Sverepec" target="_blank" rel="noopener noreferrer">Zobraziť mapu<span class="sr-only"> obradu</span></a>
                   <button class="event-calendar" data-calendar type="button" hidden>Pridať svadbu do kalendára</button>
                 </div>
-                <a class="button event-rsvp" href="#rsvp">Potvrdiť účasť</a>
+                <a class="button event-rsvp" href="#rsvp" hidden>Potvrdiť účasť</a>
               </div>
             </div>
           </article>
@@ -112,7 +112,7 @@
                   <a data-map href="https://www.google.com/maps/search/?api=1&amp;query=Kursalon%2C%20K%C3%BApele%20Nimnica" target="_blank" rel="noopener noreferrer">Zobraziť mapu<span class="sr-only"> hostiny</span></a>
                   <button class="event-calendar" data-calendar type="button" hidden>Pridať svadbu do kalendára</button>
                 </div>
-                <a class="button event-rsvp" href="#rsvp">Potvrdiť účasť</a>
+                <a class="button event-rsvp" href="#rsvp" hidden>Potvrdiť účasť</a>
                 <a class="event-route" data-route href="https://www.google.com/maps/dir/?api=1&amp;origin=Kostol%20Najsv%C3%A4tej%C5%A1ej%20Trojice%2C%20Sverepec&amp;destination=Kursalon%2C%20K%C3%BApele%20Nimnica&amp;travelmode=driving" target="_blank" rel="noopener noreferrer">Trasa z obradu na hostinu</a>
               </div>
             </div>
@@ -193,12 +193,12 @@
       </div>
       <div class="faq-list" id="faq">
         <details><summary>Kde zaparkujem a kde sa dá ubytovať?</summary><p>Podrobnosti o parkovaní a ubytovaní doplníme pred svadbou.</p></details>
-        <details><summary>Chcete sa dohodnúť na menu?</summary><p>Napíšte nám požiadavku do poznámky pri potvrdení účasti, aby sme ju mohli zohľadniť pri výbere menu.</p></details>
+        <details><summary>Chcete sa dohodnúť na menu?</summary><p>Stravovacie obmedzenia alebo alergie nám, prosím, oznámte vopred, aby sme ich mohli zohľadniť pri výbere menu.</p></details>
         <details><summary>Svadobné dary</summary><p>Najkrajším darom bude pre nás vaša prítomnosť a spoločné chvíle v náš svadobný deň. Ak by ste nás chceli potešiť aj niečím navyše, budeme vďační za príspevok na našu spoločnú budúcnosť.</p></details>
       </div>
     </section>
 
-    <section id="rsvp" class="reply" aria-labelledby="rsvp-title">
+    <section id="rsvp" class="reply" aria-labelledby="rsvp-title" hidden>
       <span class="paper-edge" aria-hidden="true"></span>
       <div class="wrap reply-inner">
         <div class="reply-copy">
