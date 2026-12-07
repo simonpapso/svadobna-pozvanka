@@ -11,7 +11,7 @@ Jednostránková slovenská pozvánka s programom, odpočtom, mapou, kalendárom
 3. Farby stránky sú v premenných na začiatku [styles.css](styles.css) a odporúčané odtiene oblečenia pri `dress-palette` v [index.html](index.html).
 4. Jedlá a poznámku k návrhu menu upravíte v sekcii `menu-hostiny` v [index.html](index.html).
 5. Fotografický predel pred príbehom používa vlastnú fotku `assets/predel-kutna-hora.webp`, predel pred informáciami pre hostí ilustračný obrázok `assets/predel-svadobny-stol.webp`. Pri výmene aktualizujte aj opis `alt` a rozmery v [index.html](index.html). Ich jemný pohyb pri scrollovaní sa automaticky vypne pri nastavení obmedzeného pohybu v zariadení; bez JavaScriptu zostávajú fotky statické.
-6. Informácie v sekcii „Pre hostí“ sú stále viditeľné bloky, ktorých obsah nastavíte v poli `faq` vo [wedding.js](wedding.js). Položka s `type: "gifts"` má ozdobný nadpis a ilustráciu; `answer` môže obsahovať text alebo zoznam odsekov. Rovnaký obsah udržiavajte aj v [index.html](index.html) pre návštevníkov bez JavaScriptu.
+6. Informácie v sekcii „Pre hostí“ sú stále viditeľné bloky, ktorých obsah nastavíte v poli `faq` vo [wedding.js](wedding.js). Ilustráciu nastavíte cez `ornament`, položka s `type: "gifts"` má ozdobný nadpis a `answer` môže obsahovať text alebo zoznam odsekov. Rovnaký obsah udržiavajte aj v [index.html](index.html) pre návštevníkov bez JavaScriptu.
 
 ## Potvrdenie účasti
 

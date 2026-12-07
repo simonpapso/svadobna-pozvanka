@@ -39,6 +39,7 @@ window.wedding = {
     {
       question: "Dary",
       type: "gifts",
+      ornament: "./assets/dary-ornament.webp",
       answer: [
         "Najkrajším darom bude pre nás vaša prítomnosť a spoločné chvíle v náš svadobný deň.",
         "Ak by ste nás chceli potešiť aj niečím navyše, budeme vďační za príspevok na našu spoločnú budúcnosť."
@@ -46,11 +47,12 @@ window.wedding = {
     },
     {
       question: "Ubytovanie",
+      ornament: "./assets/ubytovanie-ornament.webp",
       answer: "Ak by ste po oslave radi zostali na noc v areáli kúpeľov Nimnica, dajte nám, prosím, vopred vedieť. Náklady na ubytovanie si hostia hradia individuálne."
     },
-    { question: "Stravovanie", answer: "Stravovacie obmedzenia alebo alergie nám, prosím, oznámte vopred, aby sme ich mohli zohľadniť pri výbere menu." },
-    { question: "Parkovanie", answer: "Podrobnosti o parkovaní doplníme pred svadbou." },
-    { question: "Doprava", answer: "Podrobnosti o doprave do kostola aj o presune z kostola na hostinu vám upresníme pred svadbou." }
+    { question: "Stravovanie", ornament: "./assets/stravovanie-ornament.webp", answer: "Stravovacie obmedzenia alebo alergie nám, prosím, oznámte vopred, aby sme ich mohli zohľadniť pri výbere menu." },
+    { question: "Parkovanie", ornament: "./assets/parkovanie-ornament.webp", answer: "Podrobnosti o parkovaní doplníme pred svadbou." },
+    { question: "Doprava", ornament: "./assets/doprava-ornament.webp", answer: "Podrobnosti o doprave do kostola aj o presune z kostola na hostinu vám upresníme pred svadbou." }
   ],
   rsvp: {
     demo: true,

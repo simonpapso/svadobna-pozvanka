@@ -71,21 +71,23 @@ document.querySelectorAll("[data-photo]").forEach(img => {
   if (img.getAttribute("src") !== photo.src) img.src = photo.src;
 });
 
-const guestNotes = wedding.faq.map(({ question, answer, type }) => {
+const guestNotes = wedding.faq.map(({ question, answer, type, ornament }) => {
   const item = document.createElement("article");
   item.className = "guest-note";
   item.append(makeElement("h3", question));
   if (type === "gifts") {
     item.classList.add("guest-note-gifts");
-    const ornament = document.createElement("img");
-    ornament.className = "guest-ornament";
-    ornament.src = "./assets/dary-ornament.webp";
-    ornament.alt = "";
-    ornament.width = 384;
-    ornament.height = 384;
-    ornament.loading = "lazy";
-    ornament.decoding = "async";
-    item.append(ornament);
+  }
+  if (ornament) {
+    const illustration = document.createElement("img");
+    illustration.className = "guest-ornament";
+    illustration.src = ornament;
+    illustration.alt = "";
+    illustration.width = 384;
+    illustration.height = 384;
+    illustration.loading = "lazy";
+    illustration.decoding = "async";
+    item.append(illustration);
   }
   const paragraphs = Array.isArray(answer) ? answer : [answer];
   item.append(...paragraphs.map(text => makeElement("p", text)));
