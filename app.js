@@ -71,12 +71,27 @@ document.querySelectorAll("[data-photo]").forEach(img => {
   if (img.getAttribute("src") !== photo.src) img.src = photo.src;
 });
 
-const questions = wedding.faq.map(({ question, answer }) => {
-  const item = document.createElement("details");
-  item.append(makeElement("summary", question), makeElement("p", answer));
+const guestNotes = wedding.faq.map(({ question, answer, type }) => {
+  const item = document.createElement("article");
+  item.className = "guest-note";
+  item.append(makeElement("h3", question));
+  if (type === "gifts") {
+    item.classList.add("guest-note-gifts");
+    const ornament = document.createElement("img");
+    ornament.className = "guest-ornament";
+    ornament.src = "./assets/dary-ornament.webp";
+    ornament.alt = "";
+    ornament.width = 384;
+    ornament.height = 384;
+    ornament.loading = "lazy";
+    ornament.decoding = "async";
+    item.append(ornament);
+  }
+  const paragraphs = Array.isArray(answer) ? answer : [answer];
+  item.append(...paragraphs.map(text => makeElement("p", text)));
   return item;
 });
-document.querySelector("#faq").replaceChildren(...questions);
+document.querySelector("#faq").replaceChildren(...guestNotes);
 
 const nav = document.querySelector("#navigacia");
 const menu = document.querySelector(".menu-toggle");

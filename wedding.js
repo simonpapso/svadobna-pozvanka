@@ -36,9 +36,16 @@ window.wedding = {
     }
   },
   faq: [
-    { question: "Kde zaparkujem a kde sa dá ubytovať?", answer: "Podrobnosti o parkovaní a ubytovaní doplníme pred svadbou." },
-    { question: "Chcete sa dohodnúť na menu?", answer: "Stravovacie obmedzenia alebo alergie nám, prosím, oznámte vopred, aby sme ich mohli zohľadniť pri výbere menu." },
-    { question: "Svadobné dary", answer: "Najkrajším darom bude pre nás vaša prítomnosť a spoločné chvíle v náš svadobný deň. Ak by ste nás chceli potešiť aj niečím navyše, budeme vďační za príspevok na našu spoločnú budúcnosť." }
+    {
+      question: "Dary",
+      type: "gifts",
+      answer: [
+        "Najkrajším darom bude pre nás vaša prítomnosť a spoločné chvíle v náš svadobný deň.",
+        "Ak by ste nás chceli potešiť aj niečím navyše, budeme vďační za príspevok na našu spoločnú budúcnosť."
+      ]
+    },
+    { question: "Ubytovanie a parkovanie", answer: "Podrobnosti o parkovaní a ubytovaní doplníme pred svadbou." },
+    { question: "Stravovanie", answer: "Stravovacie obmedzenia alebo alergie nám, prosím, oznámte vopred, aby sme ich mohli zohľadniť pri výbere menu." }
   ],
   rsvp: {
     demo: true,
