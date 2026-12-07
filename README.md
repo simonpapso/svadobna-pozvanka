@@ -10,6 +10,7 @@ Jednostránková slovenská pozvánka s programom, odpočtom, mapou, kalendárom
 2. Do priečinka `assets` vložte vlastné fotky a nastavte ich pri `photos` vo [wedding.js](wedding.js): `hero` je titulná fotografia, `ceremony` fotografia pri obrade a `venue` fotografia hostiny. Pri každej fotografii upravte aj slovný opis v poli `alt`. Širokú úvodnú fotografiu nastavte aj v [index.html](index.html), aby sa načítala hneď po otvorení stránky.
 3. Farby stránky sú v premenných na začiatku [styles.css](styles.css) a odporúčané odtiene oblečenia pri `dress-palette` v [index.html](index.html).
 4. Jedlá a poznámku k návrhu menu upravíte v sekcii `menu-hostiny` v [index.html](index.html).
+5. Dva fotografické predely pred príbehom a informáciami pre hostí používajú ilustračné obrázky `assets/predel-olivovy-sad.webp` a `assets/predel-svadobny-stol.webp`. Pri výmene aktualizujte aj opis `alt` a rozmery v [index.html](index.html). Ich jemný pohyb pri scrollovaní sa automaticky vypne pri nastavení obmedzeného pohybu v zariadení; bez JavaScriptu zostávajú fotky statické.
 
 ## Potvrdenie účasti
 
@@ -37,6 +38,7 @@ GitHub Pages publikuje koreň vetvy `main`. Na lokálny náhľad môžete otvori
 
 ## Fotografie
 
+- Dva fotografické predely — ilustračné svadobné scény vytvorené pomocou AI.
 - Titulná fotografia z Prahy — vlastná fotografia páru.
 - Kostol Najsvätejšej Trojice vo Sverepci — dodaná fotografia upravená pomocou AI a rozšírená na šírku pre web.
 - [Svadobná sála Kursalonu v Nimnici — Svadba od Zážitkárov](https://svadbaodzazitkarov.sk/oblubeny-priestor-kursalon-nimnica/#gallery-1)

@@ -328,6 +328,16 @@ h2 em { color: var(--olive); }
     url("./assets/torn-paper.svg") bottom left / 640px 24px repeat-x;
 }
 
+.photo-divider { position: relative; isolation: isolate; overflow: hidden; height: clamp(17rem, 32vw, 28rem); background: var(--sage); }
+.photo-divider img {
+  position: absolute;
+  inset: -4.5rem 0;
+  height: calc(100% + 9rem);
+  object-position: center;
+  transform: translate3d(0, var(--photo-shift, 0px), 0);
+  will-change: transform;
+}
+
 .story {
   position: relative;
   isolation: isolate;
@@ -466,6 +476,7 @@ footer .brand { display: inline-block; margin-bottom: .6rem; }
 }
 @media (prefers-reduced-motion: reduce) {
   html { scroll-behavior: auto; }
+  .photo-divider img { transform: none; will-change: auto; }
   *, *::before, *::after { transition: none !important; }
   .invitation-intro[open]:not(.is-opening) .envelope-seal::before,
   .invitation-intro[open]:not(.is-opening) .envelope-seal::after {
