@@ -423,7 +423,7 @@ input[type="radio"] { margin: 0; accent-color: var(--green); width: 1.08rem; hei
 .status { color: var(--green); font-weight: 700; font-size: .94rem; }
 .status:not(:empty) { padding-top: .65rem; }
 .status[data-error] { color: #81372f; }
-footer { padding: 3rem 1.25rem; text-align: center; }
+footer { position: relative; padding: 3rem 1.25rem; background: var(--paper); text-align: center; }
 footer::before {
   content: "";
   display: block;
