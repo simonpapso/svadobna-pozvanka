@@ -44,7 +44,13 @@ window.wedding = {
         "Ak by ste nás chceli potešiť aj niečím navyše, budeme vďační za príspevok na našu spoločnú budúcnosť."
       ]
     },
-    { question: "Ubytovanie a parkovanie", answer: "Podrobnosti o parkovaní a ubytovaní doplníme pred svadbou." },
+    {
+      question: "Ubytovanie a parkovanie",
+      answer: [
+        "Ak by ste po oslave radi zostali na noc v areáli kúpeľov Nimnica, dajte nám, prosím, vopred vedieť. Náklady na ubytovanie si hostia hradia individuálne.",
+        "Podrobnosti o parkovaní doplníme pred svadbou."
+      ]
+    },
     { question: "Stravovanie", answer: "Stravovacie obmedzenia alebo alergie nám, prosím, oznámte vopred, aby sme ich mohli zohľadniť pri výbere menu." }
   ],
   rsvp: {
