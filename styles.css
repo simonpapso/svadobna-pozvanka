@@ -341,20 +341,24 @@ h2 em { color: var(--olive); }
 .photo-divider-couple { height: clamp(20rem, 46vw, 64rem); }
 .photo-divider-couple img { object-position: 45% 100%; }
 .photo-divider-gallery {
-  --gallery-bleed: clamp(2px, .4vw, 8px);
+  z-index: 2;
+  height: auto;
+  overflow: visible;
+  margin-block: max(0px, calc(72px - var(--section-space)));
+  background: transparent;
+}
+/* Move the complete portraits together so the parallax cannot crop faces. */
+.photo-divider-gallery-strip {
   display: grid;
   grid-template-columns: repeat(3, minmax(0, 1fr));
   gap: clamp(3px, .5vw, 10px);
-  height: auto;
+  margin: 0;
   background: #fff;
+  transform: translate3d(0, var(--photo-shift, 0px), 0);
+  will-change: transform;
 }
 .photo-divider-panel { position: relative; display: block; min-width: 0; aspect-ratio: 9 / 16; overflow: hidden; }
-/* A smaller scroll movement keeps both people in each portrait visible. */
-.photo-divider-gallery img {
-  inset: calc(0px - var(--gallery-bleed)) 0;
-  height: calc(100% + var(--gallery-bleed) * 2);
-  transform: translate3d(0, clamp(calc(0px - var(--gallery-bleed)), var(--photo-shift, 0px), var(--gallery-bleed)), 0);
-}
+.photo-divider-gallery img { position: static; height: 100%; transform: none; will-change: auto; }
 
 .story {
   position: relative;
@@ -493,7 +497,7 @@ footer .brand { display: inline-block; margin-bottom: .6rem; }
 }
 @media (prefers-reduced-motion: reduce) {
   html { scroll-behavior: auto; }
-  .photo-divider img { transform: none; will-change: auto; }
+  .photo-divider img, .photo-divider-gallery-strip { transform: none; will-change: auto; }
   *, *::before, *::after { transition: none !important; }
   .invitation-intro[open]:not(.is-opening) .envelope-seal::before,
   .invitation-intro[open]:not(.is-opening) .envelope-seal::after {
