@@ -216,8 +216,9 @@ nav a:hover { text-decoration: underline; text-underline-offset: .35em; }
   background: linear-gradient(180deg, rgb(248 244 234 / 78%), rgb(248 244 234 / 55%) 7%, transparent 23%);
   pointer-events: none;
 }
-.hero-inner { grid-area: 1 / 1; min-width: 0; z-index: 1; display: grid; place-items: center; padding-block: var(--header-height); }
-.hero-copy { width: 100%; text-align: center; text-shadow: 0 1px 5px rgb(25 20 12 / 75%); }
+/* Center the title horizontally, in the open space below the faces. */
+.hero-inner { grid-area: 1 / 1; min-width: 0; z-index: 1; display: grid; grid-template-rows: 51% minmax(0, 1fr); justify-items: center; align-items: start; }
+.hero-copy { grid-row: 2; width: 100%; text-align: center; text-shadow: 0 1px 5px rgb(25 20 12 / 75%); }
 .eyebrow { display: flex; align-items: center; gap: .65rem; font-size: .875rem; font-weight: 700; letter-spacing: .17em; line-height: 1.4; text-transform: uppercase; color: var(--olive); }
 .eyebrow::before { content: ""; width: 1.7rem; height: 1px; background: currentColor; }
 .hero .eyebrow { justify-content: center; }
@@ -461,7 +462,7 @@ footer .brand { display: inline-block; margin-bottom: .6rem; }
 }
 @media (max-width: 760px) {
   .hero-photo { aspect-ratio: 1440 / 2159; }
-  .hero-inner { align-items: end; padding-bottom: clamp(2rem, 7vw, 3rem); }
+  .hero-inner { grid-template-rows: 57% minmax(0, 1fr); }
   h1 { font-size: clamp(2.9rem, 12vw, 5.25rem); margin-block: .65rem .85rem; }
 }
 @media (max-width: 690px) {
