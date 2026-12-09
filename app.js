@@ -95,26 +95,6 @@ const guestNotes = wedding.faq.map(({ question, answer, type, ornament }) => {
 });
 document.querySelector("#faq").replaceChildren(...guestNotes);
 
-const nav = document.querySelector("#navigacia");
-const menu = document.querySelector(".menu-toggle");
-
-function toggleMenu(open) {
-  menu.setAttribute("aria-expanded", String(open));
-  nav.classList.toggle("is-open", open);
-}
-
-menu.hidden = false;
-menu.addEventListener("click", () => toggleMenu(menu.getAttribute("aria-expanded") === "false"));
-nav.addEventListener("click", event => {
-  if (event.target.closest("a")) toggleMenu(false);
-});
-document.querySelector(".site-header").addEventListener("keydown", event => {
-  if (event.key === "Escape" && menu.getAttribute("aria-expanded") === "true") {
-    toggleMenu(false);
-    menu.focus();
-  }
-});
-
 const countdown = document.querySelector("[data-countdown]");
 
 function updateCountdown() {

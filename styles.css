@@ -198,10 +198,9 @@ html.invitation-intro-active { overflow: hidden; }
 .brand { font: 500 1.65rem/1.15 var(--serif); text-decoration: none; white-space: nowrap; color: var(--green); }
 .brand span { color: var(--olive); font-size: .81em; font-style: italic; }
 nav { display: flex; align-items: center; gap: clamp(1rem, 2.45vw, 2.75rem); }
-nav a, .menu-toggle { font-size: .9rem; font-weight: 600; text-decoration: none; }
+nav a { font-size: .9rem; font-weight: 600; text-decoration: none; }
 nav a:hover { text-decoration: underline; text-underline-offset: .35em; }
 .nav-reply { border: 1px solid var(--olive); padding: .51rem 1rem; }
-.menu-toggle { display: none; padding: .45rem .8rem; background: var(--paper); border: 1px solid var(--olive); color: var(--green); }
 
 /* The opening photograph keeps its own aspect ratio and scrolls normally. */
 .opening-scenes { position: relative; isolation: isolate; overflow: clip; }
@@ -461,6 +460,7 @@ footer .brand { display: inline-block; margin-bottom: .6rem; }
   .wrap, .header-inner { width: calc(100% - 4rem); }
 }
 @media (max-width: 760px) {
+  .site-header nav { display: none; }
   .hero-photo { aspect-ratio: 1440 / 2159; }
   .hero-inner { grid-template-rows: 57% minmax(0, 1fr); }
   h1 { font-size: clamp(2.9rem, 12vw, 5.25rem); margin-block: .65rem .85rem; }
@@ -470,18 +470,6 @@ footer .brand { display: inline-block; margin-bottom: .6rem; }
   .story::after { background: rgb(255 253 248 / 68%); }
   :root { --header-height: 4.25rem; }
   .wrap, .header-inner { width: calc(100% - 2.5rem); }
-  .menu-toggle { display: inline-block; background: rgb(248 244 234 / 55%); }
-  nav {
-    position: absolute;
-    inset: var(--header-height) 1.25rem auto;
-    flex-wrap: wrap;
-    gap: .45rem 1rem;
-    padding: .8rem;
-    border: 1px solid var(--line);
-    background: var(--paper);
-    box-shadow: 0 .3rem 1rem rgb(37 45 35 / 12%);
-  }
-  .header-inner:has(.menu-toggle:not([hidden])) nav:not(.is-open) { display: none; }
   .countdown-inner { min-height: 0; align-items: flex-start; flex-direction: column; gap: 1.1rem; padding-block: 2rem; }
   .section, .event-row, .reply-inner { grid-template-columns: 1fr; gap: 1.8rem; }
   .guest-info { grid-template-columns: 1fr; }
