@@ -14,8 +14,8 @@
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&amp;family=Playfair+Display:ital,wght@0,400;0,500;1,400&amp;display=swap" rel="stylesheet">
   <link rel="preload" href="./assets/fonts/GreatVibes-Regular.ttf" as="font" type="font/ttf" crossorigin>
-  <link rel="stylesheet" href="./styles.css?v=45">
-  <script src="./wedding.js?v=14" defer></script>
+  <link rel="stylesheet" href="./styles.css?v=46">
+  <script src="./wedding.js?v=15" defer></script>
   <script src="./app.js?v=9" defer></script>
 </head>
 <body>
@@ -56,7 +56,10 @@
       <div class="opening-content">
         <section class="hero-countdown" aria-labelledby="names">
           <div class="hero">
-            <img class="hero-photo" data-photo="hero" src="./assets/titulna-praha.jpg" alt="Janka a Šimon pri západe slnka s výhľadom na Prahu" fetchpriority="high" width="2400" height="1601">
+            <picture class="hero-picture">
+              <source media="(max-width: 760px)" type="image/webp" srcset="./assets/titulna-praha-mobil-960.webp 960w, ./assets/titulna-praha-mobil-1440.webp 1440w" sizes="100vw" width="1440" height="2159">
+              <img class="hero-photo" data-photo="hero" src="./assets/titulna-praha.jpg" alt="Janka a Šimon počas spoločných chvíľ v Prahe" fetchpriority="high" width="2400" height="1601">
+            </picture>
             <div class="wrap hero-inner">
               <div class="hero-copy">
                 <h1 id="names" aria-label="Janka a Šimon"><span data-first>Janka</span><wbr><span class="name-pair"><em>&amp;</em><span data-second>Šimon</span></span></h1>

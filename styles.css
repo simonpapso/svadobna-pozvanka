@@ -209,7 +209,8 @@ nav a:hover { text-decoration: underline; text-underline-offset: .35em; }
 #names:focus { outline: none; }
 .hero { position: relative; isolation: isolate; display: grid; grid-template-columns: minmax(0, 1fr); background: var(--paper); }
 .hero::after { position: absolute; inset: 0; }
-.hero-photo { grid-area: 1 / 1; align-self: center; min-width: 0; width: 100%; height: auto; object-fit: contain; object-position: center; }
+.hero-picture { grid-area: 1 / 1; align-self: center; display: block; min-width: 0; }
+.hero-photo { min-width: 0; width: 100%; height: auto; object-fit: contain; object-position: center; }
 .hero::after {
   content: "";
   background: linear-gradient(180deg, rgb(248 244 234 / 78%), rgb(248 244 234 / 55%) 7%, transparent 23%);
@@ -459,6 +460,8 @@ footer .brand { display: inline-block; margin-bottom: .6rem; }
   .wrap, .header-inner { width: calc(100% - 4rem); }
 }
 @media (max-width: 760px) {
+  .hero-photo { aspect-ratio: 1440 / 2159; }
+  .hero-inner { align-items: end; padding-bottom: clamp(2rem, 7vw, 3rem); }
   h1 { font-size: clamp(2.9rem, 12vw, 5.25rem); margin-block: .65rem .85rem; }
 }
 @media (max-width: 690px) {

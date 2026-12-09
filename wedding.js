@@ -24,7 +24,7 @@ window.wedding = {
   photos: {
     hero: {
       src: "./assets/titulna-praha.jpg",
-      alt: "Janka a Šimon pri západe slnka s výhľadom na Prahu"
+      alt: "Janka a Šimon počas spoločných chvíľ v Prahe"
     },
     ceremony: {
       src: "./assets/svadobny-obrad-kostol.jpg",

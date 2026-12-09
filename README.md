@@ -7,7 +7,7 @@ Jednostránková slovenská pozvánka s programom, odpočtom, mapou, kalendárom
 ## Ako vložiť vlastné údaje
 
 1. Vo [wedding.js](wedding.js) upravte mená, termín, čas, miesto, odkaz na mapu, časy obradu a hostiny (`ceremony.time` a `reception.time`), termín na odpoveď a odpovede na otázky hostí. Použite časový posun platný v dátume svadby. Kalendár má celodňovú udalosť, kým je `allDay` zapnuté. Po potvrdení programu zadajte časy do `startsAt` a `endsAt` a nastavte `allDay` na `false`. Termín pre odpovede zadajte do `replyDeadline` vo formáte `RRRR-MM-DD`. Pri zmene údajov upravte aj zodpovedajúci obsah pre návštevníkov s vypnutým JavaScriptom v [index.html](index.html).
-2. Do priečinka `assets` vložte vlastné fotky a nastavte ich pri `photos` vo [wedding.js](wedding.js): `hero` je titulná fotografia, `ceremony` fotografia pri obrade a `venue` fotografia hostiny. Pri každej fotografii upravte aj slovný opis v poli `alt`. Širokú úvodnú fotografiu nastavte aj v [index.html](index.html), aby sa načítala hneď po otvorení stránky.
+2. Do priečinka `assets` vložte vlastné fotky a nastavte ich pri `photos` vo [wedding.js](wedding.js): `hero` je titulná fotografia pre počítače, `ceremony` fotografia pri obrade a `venue` fotografia hostiny. Pri každej fotografii upravte aj slovný opis v poli `alt`. Titulná fotografia v [index.html](index.html) používa `<picture>`: do šírky 760 px sa načíta zvislá fotka `titulna-praha-mobil-960.webp` alebo `titulna-praha-mobil-1440.webp`, na širších displejoch pôvodná fotka `titulna-praha.jpg`. Pri výmene udržiavajte aktuálne aj `srcset` a rozmery mobilného zdroja, jeho pomer strán v CSS a spoločný opis `alt`.
 3. Farby stránky sú v premenných na začiatku [styles.css](styles.css) a odporúčané odtiene oblečenia pri `dress-palette` v [index.html](index.html).
 4. Jedlá a poznámku k návrhu menu upravíte v sekcii `menu-hostiny` v [index.html](index.html).
 5. Fotografický predel pred príbehom používa vlastnú fotku `assets/predel-kutna-hora.webp`, predel pred informáciami pre hostí ilustračný obrázok `assets/predel-svadobny-stol.webp`. Pri výmene aktualizujte aj opis `alt` a rozmery v [index.html](index.html). Ich jemný pohyb pri scrollovaní sa automaticky vypne pri nastavení obmedzeného pohybu v zariadení; bez JavaScriptu zostávajú fotky statické.
@@ -43,6 +43,6 @@ Vlastnú doménu `jankaasimon.sk` určuje súbor [CNAME](CNAME). Hodnoty DNS pre
 
 - Predel pred príbehom — vlastná fotografia páru z Kutnej Hory.
 - Predel pred informáciami pre hostí — ilustračná svadobná scéna vytvorená pomocou AI.
-- Titulná fotografia z Prahy — vlastná fotografia páru.
+- Titulné fotografie z Prahy pre počítače a mobily — vlastné fotografie páru.
 - Kostol Najsvätejšej Trojice vo Sverepci — dodaná fotografia upravená pomocou AI a rozšírená na šírku pre web.
 - [Svadobná sála Kursalonu v Nimnici — Svadba od Zážitkárov](https://svadbaodzazitkarov.sk/oblubeny-priestor-kursalon-nimnica/#gallery-1)
