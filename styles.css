@@ -344,7 +344,7 @@ h2 em { color: var(--olive); }
   z-index: 2;
   height: auto;
   overflow: visible;
-  margin-block: max(0px, calc(72px - var(--section-space)));
+  margin-block: max(0px, calc(104px - var(--section-space)));
   background: transparent;
 }
 /* Move the complete portraits together so the parallax cannot crop faces. */
@@ -497,7 +497,7 @@ footer .brand { display: inline-block; margin-bottom: .6rem; }
 }
 @media (prefers-reduced-motion: reduce) {
   html { scroll-behavior: auto; }
-  .photo-divider img, .photo-divider-gallery-strip { transform: none; will-change: auto; }
+  .photo-divider img { transform: none; will-change: auto; }
   *, *::before, *::after { transition: none !important; }
   .invitation-intro[open]:not(.is-opening) .envelope-seal::before,
   .invitation-intro[open]:not(.is-opening) .envelope-seal::after {

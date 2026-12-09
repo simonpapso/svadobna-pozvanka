@@ -116,7 +116,7 @@ if (!countdown.hidden) {
   }, 1000);
 }
 
-// Only the two illustrative dividers move; the opening photograph stays still.
+// Only the photographic dividers move; the opening photograph stays still.
 (() => {
   const dividers = [...document.querySelectorAll("[data-parallax]")];
   if (!dividers.length) return;
@@ -126,14 +126,18 @@ if (!countdown.hidden) {
   function update() {
     frame = 0;
     for (const divider of dividers) {
-      if (reducedMotion.matches) {
+      // The gallery's scroll movement is explicitly enabled for this photo strip.
+      const gallery = divider.dataset.parallax === "gallery";
+      if (reducedMotion.matches && !gallery) {
         divider.style.removeProperty("--photo-shift");
         continue;
       }
       const bounds = divider.getBoundingClientRect();
       if (bounds.bottom < 0 || bounds.top > window.innerHeight) continue;
       const distance = window.innerHeight / 2 - (bounds.top + bounds.height / 2);
-      const shift = Math.max(-64, Math.min(64, distance * .15));
+      const limit = gallery ? 96 : 64;
+      const strength = gallery ? .35 : .15;
+      const shift = Math.max(-limit, Math.min(limit, distance * strength));
       divider.style.setProperty("--photo-shift", `${shift.toFixed(2)}px`);
     }
   }
@@ -142,9 +146,7 @@ if (!countdown.hidden) {
     if (!frame) frame = requestAnimationFrame(update);
   }
 
-  window.addEventListener("scroll", () => {
-    if (!reducedMotion.matches) scheduleUpdate();
-  }, { passive: true });
+  window.addEventListener("scroll", scheduleUpdate, { passive: true });
   window.addEventListener("resize", scheduleUpdate);
   window.addEventListener("pageshow", scheduleUpdate);
   window.addEventListener("load", scheduleUpdate, { once: true });
