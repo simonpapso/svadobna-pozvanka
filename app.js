@@ -133,7 +133,7 @@ if (!countdown.hidden) {
       const bounds = divider.getBoundingClientRect();
       if (bounds.bottom < 0 || bounds.top > window.innerHeight) continue;
       const distance = window.innerHeight / 2 - (bounds.top + bounds.height / 2);
-      const layer = divider.querySelector(".photo-divider-gallery-strip") || divider.querySelector("img");
+      const layer = divider.querySelector("img");
       // Both dividers use the same motion; the available image buffer bounds it.
       const buffer = (layer.offsetHeight - divider.clientHeight) / 2;
       const limit = Math.max(0, Math.min(64, buffer - 1));
