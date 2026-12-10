@@ -341,14 +341,16 @@ h2 em { color: var(--olive); }
 .photo-divider-couple { height: clamp(20rem, 46vw, 64rem); }
 .photo-divider-couple img { object-position: 45% 100%; }
 .photo-divider-gallery {
-  z-index: 2;
+  --gallery-bleed: clamp(6px, 2.4vw, 64px);
+  aspect-ratio: 12 / 5;
   height: auto;
-  overflow: visible;
-  margin-block: max(0px, calc(104px - var(--section-space)));
-  background: transparent;
+  background: #fff;
 }
-/* Move the framed photos together so scrolling does not change their crops. */
+/* Like the first divider, the photos move underneath a stationary torn frame. */
 .photo-divider-gallery-strip {
+  position: absolute;
+  inset: calc(0px - var(--gallery-bleed)) 0;
+  height: calc(100% + var(--gallery-bleed) * 2);
   display: grid;
   grid-template-columns: repeat(3, minmax(0, 1fr));
   gap: clamp(3px, .5vw, 10px);
@@ -357,7 +359,7 @@ h2 em { color: var(--olive); }
   transform: translate3d(0, var(--photo-shift, 0px), 0);
   will-change: transform;
 }
-.photo-divider-panel { position: relative; display: block; min-width: 0; aspect-ratio: 4 / 5; overflow: hidden; }
+.photo-divider-panel { position: relative; display: block; min-width: 0; height: 100%; overflow: hidden; }
 .photo-divider-gallery img { position: static; height: 100%; object-position: center bottom; transform: none; will-change: auto; }
 .photo-divider-panel-top img { object-position: center top; }
 
@@ -481,7 +483,7 @@ footer .brand { display: inline-block; margin-bottom: .6rem; }
 }
 @media (max-width: 760px) {
   .site-header nav { display: none; }
-  .photo-divider-panel { aspect-ratio: 3 / 4; }
+  .photo-divider-gallery { aspect-ratio: 9 / 4; }
   .hero-photo { aspect-ratio: 1440 / 2159; }
   .hero-inner { grid-template-rows: 57% minmax(0, 1fr); }
   h1 { font-size: clamp(2.9rem, 12vw, 5.25rem); margin-block: .65rem .85rem; }
@@ -499,7 +501,7 @@ footer .brand { display: inline-block; margin-bottom: .6rem; }
 }
 @media (prefers-reduced-motion: reduce) {
   html { scroll-behavior: auto; }
-  .photo-divider img { transform: none; will-change: auto; }
+  .photo-divider img, .photo-divider-gallery-strip { transform: none; will-change: auto; }
   *, *::before, *::after { transition: none !important; }
   .invitation-intro[open]:not(.is-opening) .envelope-seal::before,
   .invitation-intro[open]:not(.is-opening) .envelope-seal::after {

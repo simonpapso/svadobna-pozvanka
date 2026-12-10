@@ -126,18 +126,18 @@ if (!countdown.hidden) {
   function update() {
     frame = 0;
     for (const divider of dividers) {
-      // The gallery's scroll movement is explicitly enabled for this photo strip.
-      const gallery = divider.dataset.parallax === "gallery";
-      if (reducedMotion.matches && !gallery) {
+      if (reducedMotion.matches) {
         divider.style.removeProperty("--photo-shift");
         continue;
       }
       const bounds = divider.getBoundingClientRect();
       if (bounds.bottom < 0 || bounds.top > window.innerHeight) continue;
       const distance = window.innerHeight / 2 - (bounds.top + bounds.height / 2);
-      const limit = gallery ? 96 : 64;
-      const strength = gallery ? .35 : .15;
-      const shift = Math.max(-limit, Math.min(limit, distance * strength));
+      const layer = divider.querySelector(".photo-divider-gallery-strip") || divider.querySelector("img");
+      // Both dividers use the same motion; the available image buffer bounds it.
+      const buffer = (layer.offsetHeight - divider.clientHeight) / 2;
+      const limit = Math.max(0, Math.min(64, buffer - 1));
+      const shift = Math.max(-limit, Math.min(limit, distance * .15));
       divider.style.setProperty("--photo-shift", `${shift.toFixed(2)}px`);
     }
   }
