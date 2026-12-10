@@ -440,7 +440,7 @@ h2 em { color: var(--olive); }
 .guest-note p { max-width: 32rem; margin: .85rem auto 0; color: var(--muted); font: 400 clamp(1.05rem, 1.5vw, 1.2rem)/1.8 var(--serif); text-wrap: pretty; }
 .guest-note p + p { margin-top: 1.25rem; }
 .guest-note-gifts { grid-column: 1 / -1; padding-bottom: 1rem; }
-.guest-note-gifts h3 { font-family: var(--script); font-size: clamp(4.5rem, 9vw, 7.25rem); line-height: 1.15; }
+.guest-note-gifts h3 { font-family: var(--script); line-height: 1.15; }
 .guest-note-gifts p { max-width: 42rem; }
 .guest-ornament { width: 8rem; height: 8rem; margin: .5rem auto 1.5rem; object-fit: contain; }
 
