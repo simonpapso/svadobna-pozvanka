@@ -347,7 +347,7 @@ h2 em { color: var(--olive); }
   margin-block: max(0px, calc(104px - var(--section-space)));
   background: transparent;
 }
-/* Move the complete portraits together so the parallax cannot crop faces. */
+/* Move the framed photos together so scrolling does not change their crops. */
 .photo-divider-gallery-strip {
   display: grid;
   grid-template-columns: repeat(3, minmax(0, 1fr));
@@ -357,8 +357,9 @@ h2 em { color: var(--olive); }
   transform: translate3d(0, var(--photo-shift, 0px), 0);
   will-change: transform;
 }
-.photo-divider-panel { position: relative; display: block; min-width: 0; aspect-ratio: 9 / 16; overflow: hidden; }
-.photo-divider-gallery img { position: static; height: 100%; transform: none; will-change: auto; }
+.photo-divider-panel { position: relative; display: block; min-width: 0; aspect-ratio: 4 / 5; overflow: hidden; }
+.photo-divider-gallery img { position: static; height: 100%; object-position: center bottom; transform: none; will-change: auto; }
+.photo-divider-panel-top img { object-position: center top; }
 
 .story {
   position: relative;
@@ -480,6 +481,7 @@ footer .brand { display: inline-block; margin-bottom: .6rem; }
 }
 @media (max-width: 760px) {
   .site-header nav { display: none; }
+  .photo-divider-panel { aspect-ratio: 3 / 4; }
   .hero-photo { aspect-ratio: 1440 / 2159; }
   .hero-inner { grid-template-rows: 57% minmax(0, 1fr); }
   h1 { font-size: clamp(2.9rem, 12vw, 5.25rem); margin-block: .65rem .85rem; }
